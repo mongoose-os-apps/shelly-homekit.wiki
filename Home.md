@@ -11,7 +11,7 @@ Reverting to stock firmware is also supported (see below).
 *Note 2:* Only HomeKit is supported, no Shelly Cloud, MQTT for now.
 
 
-Alternatively, you can support the project by donating:
+If you wish to support the project by donating:
 
 [![Donate via PayPal](https://www.paypalobjects.com/en_US/i/btn/btn_donateCC_LG.gif)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=6KPSKWJDHVLB4)
 
