@@ -2,7 +2,7 @@
 
 This firmware exposes Shelly1, SHelly1PM, ShellyPlug-S, Shelly2 and Shelly25 as Apple HomeKit accessories.
 
-Firmware is compatible with stock and can be uploaded via OTA (see [here](Flashing)) or [flashed via serial connection](../blob/master/docs/flashing.md).
+Firmware is compatible with stock and can be uploaded via OTA (see [here](Flashing)) or [Serial connection](../Serial-connection).
 
 Reverting to stock firmware is also supported (see below).
 
