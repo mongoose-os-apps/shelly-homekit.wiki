@@ -1,7 +1,5 @@
 Before device can be added to a Home, setup code needs to be configured (via web interface). Pick any code.
 
-[[/resources/HomeKit-Settings.jpg]]
-
  * Some obvious combinations like 111-11-111 are explicitly disallowed by Apple and will not be accepted.
  * Note that code is not stored on the device in plain text and it is not possible to read what the current setting is.
 
