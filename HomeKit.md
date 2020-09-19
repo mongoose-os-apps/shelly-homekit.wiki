@@ -9,7 +9,7 @@ This is where you a setup the HomeKit setup code, one needs to be configured bef
 ***
 
 
-* Paired: Gives the status if the device has been pared successfully to HomeKit.
+* Paired: Gives the status if the device has been paired successfully to HomeKit.
 * Provisioned: If the paring code has been setup successfully.
 * Connection: Is split into 3 sections
   1. number of waiting connections HomeKit has requested, but the connection has not yet been established.
