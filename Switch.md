@@ -3,7 +3,9 @@
 ***
 
 **Status:** shows the status of the output relay (On / Off)
+
 **Button:** turns the relay ON or OFF.
+
 **Name:** name of the switch relay in HomeKit.
   * only used if your device has multiple switches, or you enable "Detached" mode.
   * when adding a device with. single relay (Shelly1) the hostname is used as the switch name. (this could be changed in future versions)
