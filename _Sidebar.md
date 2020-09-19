@@ -1,6 +1,7 @@
 * [[Home]]
 * [[Flashing]]
   * [[From stock firmware]]
+  * [[Serial connection]]
 * [[Setup]]
   * [[Recovery]]
   * [[LED indication]]
