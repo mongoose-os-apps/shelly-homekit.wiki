@@ -1,6 +1,7 @@
 * [[Home]]
 * [[Flashing]]
   * [[From stock firmware]]
+  * [[Reverting to stock firmware]]
 * [[Setup]]
   * [[Switch]]
   * [[HomeKit]]
