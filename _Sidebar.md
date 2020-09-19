@@ -1,7 +1,6 @@
 * [[Home]]
 * [[Flashing]]
   * [[From stock firmware]]
-  * [[Serial connection]]
 * [[Setup]]
   * [[Switch]]
   * [[HomeKit]]
@@ -9,3 +8,4 @@
   * [[Recovery]]
   * [[LED indication]]
 * [[Development]]
+  * [[Serial connection]]
