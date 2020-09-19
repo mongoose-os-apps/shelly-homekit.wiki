@@ -1,5 +1,3 @@
-# Updating from stock firmware
-
  * Download one of the release builds (see Releases) or build a firmware package yourself (see Building below).
 
  * Upload to a plain HTTP (not HTTPS) server. Use local server, e.g. Mongoose binary.
