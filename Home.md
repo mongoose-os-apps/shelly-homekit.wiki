@@ -7,6 +7,7 @@ Firmware is compatible with stock and can be uploaded via OTA (see [here](Flashi
 Reverting to stock firmware is also supported (see below).
 
 *Note:* At the moment only switch functionality is supported - no scheduling, power measurement, etc.
+
 *Note 2:* Only HomeKit is supported, no Shelly Cloud, MQTT for now.
 
 
