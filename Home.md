@@ -4,7 +4,7 @@ This firmware exposes Shelly1, SHelly1PM, ShellyPlug-S, Shelly2 and Shelly25 as 
 
 Firmware is compatible with stock and can be uploaded via OTA (Watch a 2 minute [video](https://www.youtube.com/watch?v=BZc-kp4dDRw)), for more info take a look at the flashing wiki [here](Flashing).
 
-Reverting to stock firmware is also supported (see below).
+Reverting to stock firmware is also supported [see here](Reverting-to-stock-firmware).
 
 *Note:* At the moment only switch functionality is supported - no scheduling, power measurement, etc.
 
