@@ -3,6 +3,7 @@
   * [[From stock firmware]]
   * [[Serial connection]]
 * [[Setup]]
+  * [[HomeKit]]
   * [[Recovery]]
   * [[LED indication]]
 * [[Development]]
