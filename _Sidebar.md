@@ -3,5 +3,5 @@
   * [[From stock firmware]]
 * [[Setup]]
   * [[Recovery]]
-* [[LED indication]]
+  * [[LED indication]]
 * [[Development]]
