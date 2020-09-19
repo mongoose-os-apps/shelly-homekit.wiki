@@ -16,17 +16,17 @@
   * _Outlet:_ Shown as an outlet in HomeKit.
   * _Lock:_ Shown as a lock in HomeKit.
 
-**Input Mode:** allows you to choose what type of physical switch that will be controlling the relay.
-  * _Momentary:_ push button that is only engaged while it is being depressed.
-  * _Toggle:_ always relates the relay state to the power state ON or OFF coming from the switch. This works the same way for 1, 2 or 3 switches in a hallway. When you switch the shelly via the home app or automations, it may not be in sync with the switch state any more and then you have to press the switch two times to switch the relay again.
+**Input Mode:** allows you to choose how the input associated with the switch will be controlling the relay.
+  * _Momentary:_ push button that is only engaged while it is being depressed. The relay state changes once per press.
+  * _Toggle:_ always relates the relay state to the power state ON or OFF coming from the switch. This works the same way for 1, 2 or 3 switches in a hallway. When you switch the Shelly via the home app or automations, it may not be in sync with the switch state any more and then you have to press the switch two times to switch the relay again.
   * _Edge:_ means that the relay changes its state every time when the switch also changes. It doesn’t matter if the switch is on or off, it will also toggle the relay state. That’s a good mode if you want to use a wall switch and automations / home app without the effect mentioned above.
-  * _Detached:_ the relay will be detached from the physical switch.
+  * _Detached:_ the input will be disassociated from the relay, will not affect output in any way and will instead be exposed as a separate Stateless Switch accessory.
 
 **Initial state:** how the relay acts upon power up or reboot.
   * _Off:_ is in OFF position.
   * _On:_ is in ON position
   * _Last:_ returns to the same position before power was lost or rebooted.
-  * _Input:_ whatever the physical switch set too.
+  * _Input:_ whatever the physical switch is set to.
 
 **Auto off:** Toggle to enable or disable auto off, when enabled this will automatically turn off the relay after a user set period of time.
 
