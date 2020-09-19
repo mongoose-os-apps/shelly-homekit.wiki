@@ -40,10 +40,10 @@ In HomeKit click the + in top right corner then follow the guide below on how to
 
 [[/resources/8_display_as.jpeg]]
 
-9. thats it, the switch has now been added to HomeKit.
+9. tap on "Done"
 
 [[/resources/9_added.jpeg]]
 
-You should see `Shelly1`, `Shelly25`, etc switch accessory in the list of available accessories and be able to add it with the setup code you entered earlier.
+Thats it the switch has now been added to HomeKit, you should see the switch accessory in HomeKit.
 
 Enjoy!
