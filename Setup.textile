@@ -16,7 +16,7 @@ In HomeKit click the + in top right corner and choose "Add Accessory", then foll
 
 [[/resources/2_select_accessory.jpeg]]
 
-3. Add Anyway
+3. tap on "Add Anyway"
 
 [[/resources/3_add_uncertified.jpeg]]
 
