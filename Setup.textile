@@ -4,7 +4,7 @@ see "here":HomeKit for more information.
  * Some obvious combinations like 111-11-111 are explicitly disallowed by Apple and will not be accepted.
  * Note that code is not stored on the device in plain text and it is not possible to read what the current setting is.
 
-Provision WiFi station (if not done yet). see "here":Wifi for more information.
+Provision WiFi station (if not done yet), see "here":Wifi for more information.
 
 In HomeKit click the + in top right corner and choose "Add Accessory", then follow the guide below on how to add the accessory to HomeKit.
 
