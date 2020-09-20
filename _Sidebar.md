@@ -8,8 +8,8 @@
 * Configuration
   * Device
     * [[Switch]]
-    * [[HomeKit Settings]]
-    * [[Wifi setup]]
+    * [HomeKit Settings](HomeKit)
+    * [Wifi setup](Wifi)
   * HomeKit
 * [[Development]]
   * [[Serial connection]]
