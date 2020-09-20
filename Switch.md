@@ -46,7 +46,7 @@ When "Detached" mode is enabled you should see a new section called "Input 1", y
 **Name:** name of the switch relay in HomeKit.
 
 **Input Mode:** allows you to choose how the input associated with the switch will be controlling the stateless button in HomeKit.
-  * _Momentary:_ push button that is only engaged while it is being depressed. The button is actioned once per press.
+  * _Momentary:_ the stateless button is actioned once per press.
   * _Toggle, on = off = single press:_ generate short press on each switch change, whether it's off -> on or on -> off.
   * _Toggle, on = single, off = double:_ generate single press for off -> on transition and double press for on -> off transition.
 
