@@ -7,7 +7,7 @@ Firmware is mased on Mongoose OS, please download and install the mos utility fr
 
 ## Wiring
 
- * Pinouts: [Shelly1](https://shelly.cloud/wp-content/uploads/2018/08/shelly1_pinout-800x433.jpg) [Shelly2.5](https://shelly.cloud/wp-content/uploads/2019/01/pin_out-650x397.png).
+ * Pinouts: [Shelly1](https://shelly.cloud/wp-content/uploads/2020/06/shelly1_pinout.jpg) [Shelly2.5](https://shelly.cloud/wp-content/uploads/2020/06/pin_out.png).
 
    * Essentially the same, except Shelly2.5 also exposes RST pin
 
