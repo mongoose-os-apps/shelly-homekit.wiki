@@ -39,9 +39,9 @@
 
 ***
 
-[[/resources/Switch-Input-section.jpg]]
-
 When "Detached" mode is enabled you should see a new section called "Input 1", you will see this new section for each switch you enable "Detached" mode for.
+
+[[/resources/Switch-Input-section.jpg]]
 
 **Name:** name of the switch relay in HomeKit.
 
