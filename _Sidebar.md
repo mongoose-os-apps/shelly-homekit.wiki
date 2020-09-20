@@ -3,10 +3,13 @@
   * [[From stock firmware]]
   * [Reverting to stock firmware](Flashing#reverting-to-stock-firmware)
 * [[Setup]]
-  * [[Switch]]
-  * [[HomeKit]]
-  * [[Wifi]]
-  * [[Recovery]]
-  * [[LED indication]]
+    * [[Recovery]]
+    * [[LED indication]]
+* Configuration
+  * Device
+    * [[Switch]]
+    * [[HomeKit]]
+    * [[Wifi]]
+  * HomeKit
 * [[Development]]
   * [[Serial connection]]
