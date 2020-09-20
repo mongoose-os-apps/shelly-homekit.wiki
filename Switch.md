@@ -49,3 +49,5 @@ When "Detached" mode is enabled you should see a new section called "Input 1", y
   * _Momentary:_ push button that is only engaged while it is being depressed. The relay state changes once per press.
   * _Toggle, on = off = single press:_ always relates the relay state to the power state ON or OFF coming from the switch.
   * _Toggle, on = single, off = double:_ single acton will turn the relay on, but a further a single action (even in the opposite direct) will not change the state of the really, to turn off the relay it requires a double action of the switch.
+
+** Last Event:** this the time when the event was last actioned.
