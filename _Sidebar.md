@@ -2,6 +2,7 @@
 * [[Flashing]]
   * [[From stock firmware]]
   * [[Reverting to stock firmware]]
+  * [stock](Flashing#reverting-to-stock-firmware)
 * [[Setup]]
   * [[Switch]]
   * [[HomeKit]]
