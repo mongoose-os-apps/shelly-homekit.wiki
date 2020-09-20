@@ -50,4 +50,4 @@ When "Detached" mode is enabled you should see a new section called "Input 1", y
   * _Toggle, on = off = single press:_ 
   * _Toggle, on = single, off = double:_ 
 
-** Last Event:** this the time when the event was last actioned.
+**Last Event:** this the time when the event was last actioned.
