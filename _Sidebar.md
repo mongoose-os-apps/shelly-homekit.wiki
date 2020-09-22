@@ -1,6 +1,6 @@
 * [[Home]]
 * [[Flashing]]
-  * [[From stock firmware]]
+  * [From stock firmware](Flashing#updating-from-stock-firmware)
   * [Reverting to stock firmware](Flashing#reverting-to-stock-firmware)
 * [[Setup]]
     * [[Recovery]]
