@@ -7,7 +7,7 @@
     * [[LED indication]]
 * Configuration
   * Device
-    * [[Switch]]
+    * [[Relay Settings]]
     * [HomeKit Settings](HomeKit)
     * [Wifi setup](Wifi)
   * HomeKit
