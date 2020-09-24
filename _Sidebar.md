@@ -7,7 +7,7 @@
     * [[LED indication]]
 * Configuration
   * Device
-    * [Device Settings](Setup)
+    * [Device Setup](Device)
     * [HomeKit Settings](HomeKit)
     * [Wifi setup](Wifi)
   * HomeKit
