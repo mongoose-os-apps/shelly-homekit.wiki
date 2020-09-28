@@ -1,4 +1,4 @@
-[[/resources/System-Settings.jpg]]
+[[/resources/System-Settings.jpeg]]
 
 ***
 
