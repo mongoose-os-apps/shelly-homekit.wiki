@@ -1,5 +1,5 @@
-[[/resources/Switch-Settings.jpg]]
+[[/resources/System-Settings.jpg]]
 
 ***
 
-**Status:** shows the status of the output relay (On / Off)
+**Name:** Allows you to set the hostname of the device.
