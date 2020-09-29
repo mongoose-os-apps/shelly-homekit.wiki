@@ -1,4 +1,4 @@
-Navigate your browser to http://xxx.xxx.xxx.xxx, xxx.xxx.xxx.xxx is the Shelly device IP.
+Navigate your browser to http://192.168.3.31, 192.168.3.31 is the Shelly device IP, this is the default IP of the Shelly device if it is new or has been reset to factory defaults.
 
 # System Settings
 
