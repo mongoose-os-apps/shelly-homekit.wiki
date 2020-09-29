@@ -6,7 +6,7 @@
     * [[Recovery]]
     * [[LED indication]]
 * Configuration
-  * Device
+  * Device webUI
     * [Device Setup](Device)
     * [HomeKit Settings](HomeKit)
     * [Wifi setup](Wifi)
