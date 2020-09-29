@@ -6,11 +6,11 @@
     * [[Recovery]]
     * [[LED indication]]
 * Configuration
-  * Device webUI
-    * [Device Setup](Device)
-    * [HomeKit Settings](HomeKit)
-    * [Wifi setup](Wifi)
-    * [[Firmware]]
+  * [[Device webUI]]
+    * [Device Setup](Device-webUI#device-setings)
+    * [HomeKit Settings](Device-webUI#HomeKit-settings)
+    * [Wifi setup](Device-webUI#wifi-settings)
+    * [Firmware](Device-webUI#firmware)
   * HomeKit
 * [[Development]]
   * [[Serial connection]]
