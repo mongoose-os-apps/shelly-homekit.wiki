@@ -1,4 +1,4 @@
-Before device can be added to a Home, a HomeKit setup code needs to be configured (via web interface). Pick any code.
+Before device can be added to a Home, the device needs to be first connected to your network and a HomeKit setup code needs to be configured (via web interface see "here":Device-webUI). Pick any code.
 see "here":HomeKit-settings for more information.
 
  * Some obvious combinations like 111-11-111 are explicitly disallowed by Apple and will not be accepted.
