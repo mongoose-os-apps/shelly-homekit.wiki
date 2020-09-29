@@ -12,8 +12,8 @@ This is where you a setup the HomeKit setup code, one needs to be configured bef
 **Provisioned:** If the paring code has been setup successfully.
 
 **Connection:** Is split into 3 sections
-  1. number of waiting connections HomeKit has requested, but the connection has not yet been established.
-  2. active number of HomeKit connections, (1 connection is required per iOS/tvOS/HomePod OS/macOS device).
-  3. max number of connections that the device can accept.
+   * number of waiting connections HomeKit has requested, but the connection has not yet been established.
+   * active number of HomeKit connections, (1 connection is required per iOS/tvOS/HomePod OS/macOS device).
+   * max number of connections that the device can accept.
 
 **Setup code:** this is the code needed when adding to HomeKit.
