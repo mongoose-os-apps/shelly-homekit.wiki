@@ -27,6 +27,8 @@
     * ./flash_shelly.sh hostname  (for single device)
     * ./flash_shelly.sh -a  (for all devices on the network)
 
+***
+
 ## Reverting to stock firmware
 
  It is possible to revert back to stock firmware.
