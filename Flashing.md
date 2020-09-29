@@ -39,5 +39,5 @@
    * [Shelly 2.5](https://api.shelly.cloud/firmware/SHSW-25.zip)
    * [Shelly Plug S](https://api.shelly.cloud/firmware/SHPLG-S.zip)
 
- * Script [here](../blob/master/tools/flash_shelly.sh) for an automated way to revert your devices to stock firmware.
+ * Script for an automated way to revert your devices to stock firmware (see [here](../blob/master/tools/flash_shelly.sh)).
     * ./flash_shelly.sh -m revert hostname
