@@ -2,7 +2,7 @@
 * [[Flashing]]
   * [From stock firmware](Flashing#updating-from-stock-firmware)
   * [Reverting to stock firmware](Flashing#reverting-to-stock-firmware)
-  * [Script](Flashing-Script)
+  * [Script]((Flashing#Flashing-script)
 * [[Setup]]
     * [[Recovery]]
     * [[LED indication]]
