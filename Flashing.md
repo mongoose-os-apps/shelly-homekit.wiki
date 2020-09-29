@@ -23,7 +23,7 @@
  * If everything goes well, after 30 seconds or so you will see led blinking (see LED indication section [here](LED-indication))
    and a different web interface at the same device address.
 
-  * Script [here](../blob/master/tools/flash_shelly.sh) for an automated way to update your devices.
+  * Script for an automated way to update your devices (see [here](../blob/master/tools/flash_shelly.sh)).
     * ./flash_shelly.sh hostname  (for single device)
     * ./flash_shelly.sh -a  (for all devices on the network)
 
