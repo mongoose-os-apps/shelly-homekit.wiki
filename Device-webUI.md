@@ -1,3 +1,5 @@
+Navigate your browser to http://xxx.xxx.xxx.xxx, xxx.xxx.xxx.xxx is the Shelly device IP.
+
 # System Settings
 
 [[/resources/System-Settings.jpeg]]
