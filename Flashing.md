@@ -23,7 +23,7 @@
  * If everything goes well, after 30 seconds or so you will see led blinking (see LED indication section [here](LED-indication))
    and a different web interface at the same device address.
 
-  * Script for an automated way to update your devices (see [here](../blob/master/tools/flash_shelly.sh)).
+  * Script for an automated way to update your devices (see below).
     * ./flash_shelly.sh hostname  (for single device)
     * ./flash_shelly.sh -a  (for all devices on the network)
 
@@ -41,7 +41,7 @@
    * [Shelly 2.5](https://api.shelly.cloud/firmware/SHSW-25.zip)
    * [Shelly Plug S](https://api.shelly.cloud/firmware/SHPLG-S.zip)
 
- * Script for an automated way to revert your devices to stock firmware (see [here](../blob/master/tools/flash_shelly.sh)).
+ * Script for an automated way to revert your devices to stock firmware (see below).
     * ./flash_shelly.sh -m revert hostname
 
 
