@@ -10,6 +10,7 @@
     * [Device Setup](Device)
     * [HomeKit Settings](HomeKit)
     * [Wifi setup](Wifi)
+    * [[Firmware]]
   * HomeKit
 * [[Development]]
   * [[Serial connection]]
