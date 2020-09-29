@@ -20,7 +20,7 @@
     * For Shelly1: `http://rojer.me/files/shelly/shelly-homekit-Shelly1.zip`
     * For Shelly25: `http://rojer.me/files/shelly/shelly-homekit-Shelly25.zip`
 
- * If everything goes well, after 30 seconds or so you will see led blinking (see LED indication section below)
+ * If everything goes well, after 30 seconds or so you will see led blinking (see LED indication section [here](LED-indication))
    and a different web interface at the same device address.
 
   * Script [here](../blob/master/tools/flash_shelly.sh) for an automated way to update your devices.
