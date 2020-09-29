@@ -8,8 +8,8 @@
 * Configuration
   * [[Device webUI]]
     * [Device Setup](System-Settings)
-    * [HomeKit Settings](HomeKit-setup)
-    * [Wifi setup](Wifi-settings)
+    * [HomeKit Settings](HomeKit-settings)
+    * [Wifi setup](WiFi-setup)
     * [Firmware](Firmware)
   * HomeKit
 * [[Development]]
