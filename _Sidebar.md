@@ -7,10 +7,10 @@
     * [[LED indication]]
 * Configuration
   * [[Device webUI]]
-    * [Device Setup](Device-webUI#device-setings)
-    * [HomeKit Settings](Device-webUI#HomeKit-settings)
-    * [Wifi setup](Device-webUI#wifi-settings)
-    * [Firmware](Device-webUI#firmware)
+    * [Device Setup](System-Settings)
+    * [HomeKit Settings](HomeKit-settings)
+    * [Wifi setup](Wifi-settings)
+    * [Firmware](Firmware)
   * HomeKit
 * [[Development]]
   * [[Serial connection]]
