@@ -9,7 +9,7 @@
   * [[Device webUI]]
     * [Device Setup](System-Settings)
     * [HomeKit Settings](HomeKit-settings)
-    * [Wifi setup](WiFi-setup)
+    * [WiFi setup](WiFi-setup)
     * [Firmware](Firmware)
   * HomeKit
 * [[Development]]
