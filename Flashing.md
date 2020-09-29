@@ -33,11 +33,11 @@
 
  * You can revert to stock firmware via the device webUI by clicking the "Revert" button, see [here](Device-webUI#firmware) 
  * Stock firmware for can be downloaded from the official URL's below, and upload via web interface.:
-   * [Shelly 1](http://api.shelly.cloud/firmware/SHSW-1.zip)
-   * [Shelly 1PM](http://api.shelly.cloud/firmware/SHSW-PM.zip)
-   * [Shelly 2](http://api.shelly.cloud/firmware/SHSW-21.zip)
-   * [Shelly 2.5](http://api.shelly.cloud/firmware/SHSW-25.zip)
-   * [Shelly Plug S](http://api.shelly.cloud/firmware/SHPLG-S.zip)
+   * [Shelly 1](https://api.shelly.cloud/firmware/SHSW-1.zip)
+   * [Shelly 1PM](https://api.shelly.cloud/firmware/SHSW-PM.zip)
+   * [Shelly 2](https://api.shelly.cloud/firmware/SHSW-21.zip)
+   * [Shelly 2.5](https://api.shelly.cloud/firmware/SHSW-25.zip)
+   * [Shelly Plug S](https://api.shelly.cloud/firmware/SHPLG-S.zip)
 
  * Script [here](../blob/master/tools/flash_shelly.sh) for an automated way to revert your devices to stock firmware.
     * ./flash_shelly.sh -m revert hostname
