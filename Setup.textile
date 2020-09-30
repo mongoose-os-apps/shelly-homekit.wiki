@@ -6,4 +6,4 @@ Provision WiFi station (if not done yet), see "here":Wifi-setup for more informa
 
 Now that your device is attached to your network, you need to setup a HomeKit setup code, Pick any code, see "here":HomeKit-settings for more information.
 
-OK, now your ready to add the device to HomeKit, if you need help in doing this please read the detailed instructions "here":HomeKit-Setup)
+OK, now your ready to add the device to HomeKit, if you need help in doing this please read the detailed instructions "here":Adding-device)
