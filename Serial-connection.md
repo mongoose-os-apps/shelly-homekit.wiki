@@ -27,7 +27,7 @@ Firmware is mased on Mongoose OS, please download and install the mos utility fr
      * GPIO0 - GND
        * This connection makes ESP8266 boot into flash loader at power up.
 
-   * See [this photo](../resources/Shelly1-serial.jpg)
+   * See [this photo](resources/Shelly1-serial.jpg)
      * Blue wire is the GPIO0 pin and is connected to an extra GND pin on the converter.
 
 ## Checking connectivity
