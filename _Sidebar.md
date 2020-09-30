@@ -13,6 +13,6 @@
     * [WiFi setup](WiFi-setup)
     * [Firmware](Firmware)
   * HomeKit
-    * [Setup](HomeKit-setup)
+    * [Adding device](Adding-device)
 * [[Development]]
   * [[Serial connection]]
