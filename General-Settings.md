@@ -1,0 +1,7 @@
+[[/resources/General-Settings.jpg]]
+
+***
+
+**Name:** Allows you to set the hostname of the device.
+
+**Mode:** Sets the device function (Switch or Roller Shutter)
