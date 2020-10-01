@@ -8,7 +8,8 @@
     * [[LED indication]]
 * Configuration
   * [[Device webUI]]
-    * [Device Setup](System-Settings)
+    * [General Settings](General-Settings)
+    * [Switch Settings](Switch-Settings)
     * [HomeKit Settings](HomeKit-settings)
     * [WiFi setup](WiFi-setup)
     * [Firmware](Firmware)
