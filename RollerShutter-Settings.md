@@ -4,7 +4,7 @@
 
 **Name:** name of the accessory in HomeKit.
 
-**Status:** shows the status of the motor, (idle, moving and position)
+**Status:** shows the status of the motor (idle, moving and position).
 
 **Open / Close buttons:** Activates the motor in those directions.
 
@@ -20,7 +20,7 @@
 
 **Swap Outputs:** this will swap the relay output to the motor so that you can setup the direction of the motor.  
 
-**Save button:** saves settings
+**Save button:** saves settings.
 
 **Calibration button:** start the calibration process.
 
