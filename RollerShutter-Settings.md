@@ -19,3 +19,10 @@
 **Swap Inputs:** this will swap the control buttons so that you can setup the direction of the motor.
 
 **Swap Outputs:** this will swap the relay output to the motor so that you can setup the direction of the motor.  
+
+**Save button:** saves settings
+
+** Calibration button:** start the calibration process.
+
+***
+
