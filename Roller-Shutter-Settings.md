@@ -26,9 +26,9 @@
 
 ***
 
-When "Detached" mode is enabled you should see a new section called "Input 1", you will see this new section for each switch you enable "Detached" mode for. To use "Detached" mode we recommend using a Momentary type physical switch.
+When "Detached" mode is enabled you should see 2 new sections called "Input 1" and "Input 2". To use "Detached" mode we recommend using a Momentary type physical switch.
 
-[[/resources/Switch-Input-section.jpg]]
+[[/resources/RollerShutter-Input-section.jpg]]
 
 **Name:** name of the accessory in HomeKit.
 
