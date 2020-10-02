@@ -30,7 +30,7 @@ When "Detached" mode is enabled you should see a new section called "Input 1", y
 
 [[/resources/Switch-Input-section.jpg]]
 
-**Name:** name of the switch relay in HomeKit.
+**Name:** name of the accessory in HomeKit.
 
 **Input Mode:** allows you to choose how the input associated with the switch will be controlling the stateless button in HomeKit.
   * _Momentary:_ the stateless button is actioned once per press.
