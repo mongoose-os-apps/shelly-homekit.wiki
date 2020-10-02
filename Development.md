@@ -116,3 +116,22 @@ null
 ```
 
 This allows for safe development without a serial connection.
+
+
+## Web UI development
+
+Making UI changes can be done without rebuilding and reflashing entire firmware.
+
+After making a change to [fs_src/index.html](https://github.com/mongoose-os-apps/shelly-homekit/blob/master/fs_src/index.html), create `index.html.gz` by running `make fs/index.html.gz` and then use mos utility to upload to the device. Reload the page, test, repeat.
+
+The same applies to style.css.
+
+Here's a single shelly command that will rebuild and upload both:
+
+```
+make fs/*.gz && \
+  mos --port ws://shelly25-test.local/rpc put fs/index.html.gz && \
+  mos --port ws://shelly25-test.local/rpc put fs/style.css.gz
+```
+
+Replace `shelly25-test` with you device name.
