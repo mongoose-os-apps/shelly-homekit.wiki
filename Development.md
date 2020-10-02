@@ -134,4 +134,4 @@ make fs/*.gz && \
   mos --port ws://shelly25-test.local/rpc put fs/style.css.gz
 ```
 
-Replace `shelly25-test` with you device name.
+Replace `shelly25-test` with your device host name.
