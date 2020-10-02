@@ -1,4 +1,12 @@
-[[/resources/RollerShutter-Settings.jpg]]
+Shelly 2.5 supports roller-shutter mode. When first selected in general settings, the following configuration section will appear:
+
+[[/resources/RollerShutter-Settings-no-cal.png]]
+
+First, device needs to be calibrated - start calibration by pressing the button at the bottom.
+
+You should see the curtain moving to the fully open position first, then fully closed and finally position itself (roughly) in the middle.
+
+After this, position of the curtain can be controlled from the Home app as well as Web UI.
 
 ***
 
