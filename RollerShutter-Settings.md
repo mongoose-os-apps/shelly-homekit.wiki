@@ -22,7 +22,7 @@
 
 **Save button:** saves settings
 
-** Calibration button:** start the calibration process.
+**Calibration button:** start the calibration process.
 
 ***
 
