@@ -37,6 +37,8 @@
   * _SS:_ is the number of seconds
   * _sss:_ is the number of milliseconds.
 
+**Save button:** saves settings.
+
 ***
 
 When "Detached" mode is enabled you should see a new section called "Input 1", you will see this new section for each switch you enable "Detached" mode for. To use "Detached" mode we recommend using a Momentary type physical switch.
