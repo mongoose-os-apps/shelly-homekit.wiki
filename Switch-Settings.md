@@ -51,3 +51,5 @@ When "Detached" mode is enabled you should see a new section called "Input 1", y
   * _Toggle, on = single, off = double:_ generate single press for off -> on transition and double press for on -> off transition.
 
 **Last Event:** this the time when the event was last actioned.
+
+**Save button:** saves settings.
