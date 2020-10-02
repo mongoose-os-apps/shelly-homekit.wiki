@@ -10,7 +10,7 @@
   * [[Device webUI]]
     * [General Settings](General-Settings)
     * [Switch Settings](Switch-Settings)
-    * [RollerShutter Settings](RollerShutter-Settings)
+    * [RollerShutter Settings](Roller-Shutter-Settings)
     * [HomeKit Settings](HomeKit-settings)
     * [WiFi setup](WiFi-setup)
     * [Firmware](Firmware)
