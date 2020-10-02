@@ -8,6 +8,8 @@ Code contributions are welcome! See open issues and feel free to pick one up.
  * For local builds - Docker engine (Community Edition).
  * `mos` CLI tool - get it [here](https://mongoose-os.com/docs/mongoose-os/quickstart/setup.md).
 
+***
+
 ## Building
 
 In the top level directory, run `make` with the desired target - one of `Shelly1`, `Shelly1PM`, `Shelly2`, `Shelly25` or `ShellyPlugS`.
@@ -41,6 +43,8 @@ cp ./build_Shelly25/fw.zip shelly-homekit-Shelly25.zip
 ```
 
 Note: First build may take a while - it will have to fetch the build image (~1 GB) and library dependencies. Subsequent builds will be fast.
+
+***
 
 ## Console logs
 
@@ -78,6 +82,7 @@ For obvious reasons logs are only available once device connects to WiFi, so thi
 
 TODO: integrate [file-logger library](https://github.com/mongoose-os-libs/file-logger).
 
+***
 
 ## Deploying firmware using OTA
 
@@ -117,6 +122,7 @@ null
 
 This allows for safe development without a serial connection.
 
+***
 
 ## Web UI development
 
