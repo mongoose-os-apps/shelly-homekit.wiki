@@ -4,16 +4,21 @@ This firmware exposes Shelly1, SHelly1PM, ShellyPlug-S, Shelly2 and Shelly25 as 
 
 Firmware is compatible with stock and can be uploaded via OTA (Watch a 2 minute [video](https://www.youtube.com/watch?v=BZc-kp4dDRw)), for more info take a look at the flashing wiki [here](Flashing#updating-from-stock-firmware).
 
+At the moment only the following functionality is supported:
+ * Switch functionality - all relevant models, with auto-off and separate input tile as an option.
+ * Power measurement: only Shelly 2.5, not Shelly1PM
+ * Roller-shutter mode (Shelly 2.5 only). 
+
 Reverting to stock firmware is also supported [see here](Flashing#reverting-to-stock-firmware).
 
-*Note:* At the moment only switch functionality is supported - no scheduling, power measurement, etc.
+*Note:* Only HomeKit is supported, no Shelly Cloud, MQTT or web hooks for now.
 
-*Note 2:* Only HomeKit is supported, no Shelly Cloud, MQTT for now.
-
+If you find a bug or would like to request a feature, please have a look at existing [issues](https://github.com/mongoose-os-apps/shelly-homekit/issues) and upvote or file a new one.
 
 If you wish to support the project by donating:
 
 [![Donate via PayPal](https://www.paypalobjects.com/en_US/i/btn/btn_donateCC_LG.gif)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=6KPSKWJDHVLB4)
 
 ## License
+
 This firmware is free software and is distributed under [Apache 2.0 license](LICENSE).
