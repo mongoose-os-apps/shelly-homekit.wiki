@@ -26,3 +26,20 @@
 
 ***
 
+When "Detached" mode is enabled you should see a new section called "Input 1", you will see this new section for each switch you enable "Detached" mode for. To use "Detached" mode we recommend using a Momentary type physical switch.
+
+[[/resources/Switch-Input-section.jpg]]
+
+**Name:** name of the switch relay in HomeKit.
+
+**Input Mode:** allows you to choose how the input associated with the switch will be controlling the stateless button in HomeKit.
+  * _Momentary:_ the stateless button is actioned once per press.
+  * _Toggle, on = off = single press:_ generate short press on each switch change, whether it's off -> on or on -> off.
+  * _Toggle, on = single, off = double:_ generate single press for off -> on transition and double press for on -> off transition.
+
+**Last Event:** this the time when the event was last actioned.
+
+**Save button:** saves settings.
+
+***
+
