@@ -13,7 +13,7 @@
     * [Roller Shutter Settings](Roller-Shutter-Settings)
     * [HomeKit Settings](HomeKit-settings)
     * [WiFi setup](WiFi-setup)
-    * [Firmware](Firmware)
+    * [System Settings](System-Settings)
   * HomeKit
     * [Adding device](Adding-device)
 * [[Development]]
