@@ -11,3 +11,5 @@
 **Update from file:** allows you to select a zip file to manually update the firmware.
 
 **Upload button** this will flash the selected file you choose to the device.
+
+**Debug Log** when enabled shows logging information at http://_hostname_/debug/log
