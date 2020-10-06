@@ -1,4 +1,4 @@
-[[/resources/HomeKit-Settings.jpg]]
+[[/resources/HomeKit-Settings.png]]
 
 This is where you a setup the HomeKit setup code, one needs to be configured before you can add the device to HomeKit. Pick any code.
 

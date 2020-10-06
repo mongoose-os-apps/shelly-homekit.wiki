@@ -1,4 +1,4 @@
-[[/resources/Wifi-Settings.jpg]]
+[[/resources/Wifi-Settings.png]]
 
 ***
 
