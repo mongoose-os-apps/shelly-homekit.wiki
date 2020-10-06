@@ -72,3 +72,7 @@ for example:
   * `./flash_shelly.sh -am keep` this will update all available shelly devices on the current firmware type (Stock or HomeKit) to latest version.
   * `./flash_shelly.sh hostname` this will update the device hostname to current firmware version that is available.
   * `./flash_shelly.sh -m revert hostname` this will revert the device hostname to latest stock firmware version that is available (this can also be used with -a `./flash_shelly.sh -am revert` to revert all devices on the network).
+
+example:
+[[/flash_script_ss.jpg]]
+
