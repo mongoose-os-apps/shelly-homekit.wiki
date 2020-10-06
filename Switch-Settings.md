@@ -1,4 +1,4 @@
-[[/resources/Switch-Settings.jpg]]
+[[/resources/Switch-Settings.png]]
 
 ***
 
