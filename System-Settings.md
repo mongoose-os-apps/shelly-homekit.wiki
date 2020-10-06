@@ -12,4 +12,4 @@
 
 **Upload button** this will flash the selected file you choose to the device.
 
-**Debug Log** when enabled shows logging information at http://_hostname_/debug/log
+**Debug Log** when enabled shows logging information at `http://hostname.local/debug/log`.
