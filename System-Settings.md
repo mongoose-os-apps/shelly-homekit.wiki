@@ -1,4 +1,4 @@
-[[/resources/Firmware.jpg]]
+[[/resources/System-Settings]]
 
 ***
 
