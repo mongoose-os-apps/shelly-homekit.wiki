@@ -52,7 +52,7 @@
 There is a Python script works with macOS / Linux (it should also work with windows, but it has yet to be tested). It can be downloaded [here](../archive/master.zip), simply download the zip, unpack and in terminal navigate to the tools folder and run the command. 
   * i.e `./flash_script.py -a` will scan your network for all available devices and ask you if you wish to flash the found device(s) to homekit firmware. 
 
-Requirements: Python 3.6 or later. (if for some reason you can install version 3.6 or later.
+Requirements: Python 3.6 or later.
 
 You can do various things with the script see bellow:
 ```
