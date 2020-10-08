@@ -49,28 +49,29 @@
 
 ## Script
 
-There is a script that works with macOS / Linux that can be downloaded [here](../archive/master.zip), simply download the zip, unpack and in terminal navigate to the tools folder and run the command. 
-  * i.e `./flash_script.sh -a` will scan your network for all available devices and ask you if you wish to flash the found device(s) to homekit firmware.
+There is a Python script works with macOS / Linux (it may also work with windows, but it has yet to be tested). It can be downloaded [here](../archive/master.zip), simply download the zip, unpack and in terminal navigate to the tools folder and run the command. 
+  * i.e `./flash_script.py -a` will scan your network for all available devices and ask you if you wish to flash the found device(s) to homekit firmware. 
+
+Requirements: Python 3.6 or later. (if for some reason you can install version 3.6 or later, please try the Bash script version located in the same folder.
 
 You can do various things with the script see bellow:
-
 ```
-Shelly HomeKit flashing script utility
-Usage: ./flash_shelly.sh -{m|l|a|e|n|y|V|h} {hostname(s) optional}
- -m {homekit|revert|keep}   Script mode.
- -l                         List info of shelly device.
- -a                         Run against all the devices on the network.
- -e                         Exclude hosts from found devices.
- -n                         Do a dummy run through.
- -y                         Do not ask any confirmation to perform the flash.
- -V {version number}        Force a particular version.
- -h                         This help text.
+ Shelly HomeKit flashing script utility
+ Usage: -{m|l|a|n|y|h} {hostname(s) optional}
+  -m {homekit|revert|keep}   Script mode.
+  -l                         List info of shelly device.
+  -a                         Run against all the devices on the network.
+  -n                         Do a dummy run through.
+  -y                         Do not ask any confirmation to perform the flash.
+  -V                         Force a particular version.
+  -D                         Enable Debug Logging, you can increase logging with (-DD).
+  -h                         This help text.
 ```
 
 for example:
-  * `./flash_shelly.sh -la` this will list all available shelly devices and report the current firmware version that is available.
-  * `./flash_shelly.sh -am keep` this will update all available shelly devices on the current firmware type (Stock or HomeKit) to latest version.
-  * `./flash_shelly.sh hostname` this will update the device hostname to current firmware version that is available.
-  * `./flash_shelly.sh -m revert hostname` this will revert the device hostname to latest stock firmware version that is available (this can also be used with -a `./flash_shelly.sh -am revert` to revert all devices on the network).
+  * `./flash_shelly.py -la` this will list all available shelly devices and report the current firmware version that is available.
+  * `./flash_shelly.py -am keep` this will update all available shelly devices on the current firmware type (Stock or HomeKit) to latest version.
+  * `./flash_shelly.py hostname` this will update the device hostname to current firmware version that is available.
+  * `./flash_shelly.py -m revert hostname` this will revert the device hostname to latest stock firmware version that is available (this can also be used with -a `./flash_shelly.py -am revert` to revert all devices on the network).
 
 
