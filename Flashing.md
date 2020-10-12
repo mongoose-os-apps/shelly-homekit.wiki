@@ -33,7 +33,7 @@
 
  It is possible to revert back to stock firmware.
 
- * You can revert to stock firmware via the device webUI by clicking the "Revert" button, see [here](Firmware) 
+ * You can revert to stock firmware via the device webUI by clicking the "Revert" button, see [here](System-Settings) 
  * Stock firmware for can be downloaded from the official URL's below, and upload via web interface.:
    * [Shelly 1](https://api.shelly.cloud/firmware/SHSW-1.zip)
    * [Shelly 1PM](https://api.shelly.cloud/firmware/SHSW-PM.zip)
