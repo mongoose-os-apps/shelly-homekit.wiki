@@ -42,7 +42,7 @@
    * [Shelly Plug S](https://api.shelly.cloud/firmware/SHPLG-S.zip)
 
  * Script for an automated way to revert your devices to stock firmware (see below).
-    * ./flash_shelly.sh -m revert hostname
+    * ./flash_shelly.py -m revert hostname
 
 
 ***
