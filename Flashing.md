@@ -56,16 +56,30 @@ Requirements: Python 3.6 or later.
 
 You can do various things with the script see bellow:
 ```
- Shelly HomeKit flashing script utility
- Usage: -{m|l|a|n|y|h} {hostname(s) optional}
-  -m {homekit|revert|keep}   Script mode.
-  -l                         List info of shelly device.
-  -a                         Run against all the devices on the network.
-  -n                         Do a dummy run through.
-  -y                         Do not ask any confirmation to perform the flash.
-  -V                         Force a particular version.
-  -D                         Enable Debug Logging, you can increase logging with (-DD).
-  -h                         This help text.
+usage: flash_shelly.py [-h] [-m {homekit,keep,revert}] [-a] [-l] [-e [EXCLUDE [EXCLUDE ...]]] [-n] [-y] [-V VERSION]
+                       [--variant VARIANT] [-v {0,1}]
+                       [hosts [hosts ...]]
+
+Shelly HomeKit flashing script utility
+
+positional arguments:
+  hosts
+
+optional arguments:
+  -h, --help            show this help message and exit
+  -m {homekit,keep,revert}, --mode {homekit,keep,revert}
+                        Script mode.
+  -a, --all             Run against all the devices on the network.
+  -l, --list            List info of shelly device.
+  -e [EXCLUDE [EXCLUDE ...]], --exclude [EXCLUDE [EXCLUDE ...]]
+                        Exclude hosts from found devices.
+  -n, --assume-no       Do a dummy run through.
+  -y, --assume-yes      Do not ask any confirmation to perform the flash.
+  -V VERSION, --version VERSION
+                        Force a particular version.
+  --variant VARIANT     Prerelease variant name.
+  -v {0,1}, --verbose {0,1}
+                        Enable verbose logging level.
 ```
 
 macOS / Linux example:
