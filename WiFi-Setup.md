@@ -13,7 +13,7 @@
 * _IP:_ Shows the local IP of the current connection.
 
 RSSI meaning:
--30 -> -66 Very Good
--67 -> -70 Good
--71 -> -79 Okay
--80 -> -90 Bad
+*-30 -> -66 Very Good
+*-67 -> -70 Good
+*-71 -> -79 Okay
+*-80 -> -90 Bad
