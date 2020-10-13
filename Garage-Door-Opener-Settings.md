@@ -1,5 +1,3 @@
-# Garage Door Opener mode
-
 Shelly switch can be put into Garage Door Opener mode (see [[General Settings|General-Settings]]).
 
 ## Overview
