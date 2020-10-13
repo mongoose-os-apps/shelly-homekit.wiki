@@ -11,6 +11,7 @@
     * [General Settings](General-Settings)
     * [Switch Settings](Switch-Settings)
     * [Roller Shutter Settings](Roller-Shutter-Settings)
+    * [Garage Door Opener Settings](Garage-Door-Opener-Settings)
     * [HomeKit Settings](HomeKit-settings)
     * [WiFi setup](WiFi-setup)
     * [System Settings](System-Settings)
