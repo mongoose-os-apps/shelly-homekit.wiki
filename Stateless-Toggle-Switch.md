@@ -22,5 +22,18 @@ You should now see a screen like below.
 [[/resources/HomeKit-Examples/Shortcut-Empty.jpeg]]
 
 Now we can start creating our toggle state, 
-  we need to add an IF, so in the search box at bottom of screen type IF. [[/resources/HomeKit-Examples/Shortcut-search.jpeg]]
+  we need to add an IF, so in the search box at bottom of screen type IF.
 
+  [[/resources/HomeKit-Examples/Shortcut-search.jpeg]]
+
+  select the 'If' action from the list.
+
+  [[/resources/HomeKit-Examples/actions-list.jpeg]]
+
+  you should now see something like this:
+
+  [[/resources/HomeKit-Examples/stage1.jpeg]]
+
+  [[/resources/HomeKit-Examples/stage2.jpeg]]
+
+  [[/resources/HomeKit-Examples/stage3.jpeg]]
