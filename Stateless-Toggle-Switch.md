@@ -7,7 +7,7 @@ you should now see a new tile in HomeKit, like below.
 
 [[/resources/HomeKit-Examples/detatched-tile.jpeg]]
 
-Long press on the tile, and you should now see this.
+Tap on the tile, and you should now see this.
 
 [[/resources/HomeKit-Examples/Stateless-switch1.jpeg]]
 
