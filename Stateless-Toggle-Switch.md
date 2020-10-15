@@ -92,14 +92,12 @@ Now we can start creating our toggle state,
 
   You should now see something like this:
 
-  [[/resources/HomeKit-Examples/stage12.jpeg]]
+  [[/resources/HomeKit-Examples/stage13.jpeg]]
 
   That the script done, you can now Tap on "NEXT", and you should see something like:
 
-  [[/resources/HomeKit-Examples/stage13.jpeg]]
+  [[/resources/HomeKit-Examples/stage14.jpeg]]
 
   then "DONE"
-
-  [[/resources/HomeKit-Examples/stage14.jpeg]]
 
   Thats it, you can close this window by tapping on the X in the top right corner. Test the stateless switch to see if ot works as expected.
