@@ -15,8 +15,8 @@
     * [HomeKit Settings](HomeKit-settings)
     * [WiFi setup](WiFi-setup)
     * [System Settings](System-Settings)
-  * HomeKit
-    * [Adding device](Adding-device)
-    * [Stateless Toggle Example](Stateless-Toggle-Switch)
+* HomeKit
+  * [Adding device](Adding-device)
+  * [Stateless Toggle Example](Stateless-Toggle-Switch)
 * [[Development]]
   * [[Serial connection]]
