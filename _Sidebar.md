@@ -17,5 +17,6 @@
     * [System Settings](System-Settings)
   * HomeKit
     * [Adding device](Adding-device)
+    * [Stateless Toggle Example](Stateless-Toggle-Switch)
 * [[Development]]
   * [[Serial connection]]
