@@ -14,9 +14,11 @@ Long press on the tile, and you should now see this.
 Tap on "Add" on "Single Press" (or any of the 3 actions you wish to program), and scroll to the bottom of the screen.
 
 You should now see "Convert To Shortcut" like below. Tap on it.
+
 [[/resources/HomeKit-Examples/Convert-To-Shortcut.jpeg]]
 
 You should now see a screen like below.
+
 [[/resources/HomeKit-Examples/Shortcut-Empty.jpeg]]
 
 Now we can start creating our toggle state, 
