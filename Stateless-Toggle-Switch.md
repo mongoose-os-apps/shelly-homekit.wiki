@@ -56,13 +56,13 @@ Now we can start creating our toggle state,
 
   [[/resources/HomeKit-Examples/stage6.jpeg]]
 
-  Now we need to create the action what do if the accessory is ON, in this example we are going to turn then light off. Tap on "Scenes and Accessories" in the action, in the next screen choose the same Accessory you did before earlier (in this example it was "Front Door Light"), and Tap on Next.
+  Now we need to create the action what do if the accessory is ON, in this example we are going to turn the light OFF. Tap on "Scenes and Accessories" in the action, in the next screen choose the same Accessory you did before earlier (in this example it was "Front Door Light"), and Tap on Next.
 
   You should see the chosen accessory like below:
 
   [[/resources/HomeKit-Examples/stage7.jpeg]]
 
-  In this screen we make sure the accessory is going to be set to the correct state, when the button is pressed IF the accessory was ON, so in this example we turn it OFF. (which it is already set to OFF here, if it is on Tap the accessory icon to toggle the state to OFF), and Tap on "DONE"
+  In this screen we make sure the accessory is going to be set to the correct state, when the button is pressed IF the accessory was ON, so in this example we turn it OFF. (which it is already set to OFF here, if it is ON Tap the accessory icon to toggle the state to OFF), and Tap on "DONE"
 
   You should now see something like this:
 
@@ -70,18 +70,36 @@ Now we can start creating our toggle state,
 
   Now we need to Add a 2nd action to turn the Accessory ON, If the accessory was OFF, In the search box, start typing "Control", and you should see something like below:
 
-  [[/resources/HomeKit-Examples/stage9.jpeg]]
+  [[/resources/HomeKit-Examples/Shortcut-search.jpeg]]
 
   What we are looking for is "Control xxxxxx", where the 'xxxxxx' is the name of your HomeKit home, in the example it is "Control Test Home". (see below), Tap on it.
 
-  [[/resources/HomeKit-Examples/stage10.jpeg]]
+  [[/resources/HomeKit-Examples/stage9.jpeg]]
 
   This should add a new action box, see below:
 
-  [[/resources/HomeKit-Examples/stage11.jpeg]]
+  [[/resources/HomeKit-Examples/stage10.jpeg]]
 
   We need to move it into the "Otherwise" area like we did before, so Tap and Hold on it, and drag it into the area.
 
+  [[/resources/HomeKit-Examples/stage11.jpeg]]
+
+  Now we need to create the action what do if the accessory is OFF, in this example we are going to turn the light ON. Tap on "Scenes and Accessories" in the action, in the next screen choose the same Accessory you did before earlier (in this example it was "Front Door Light"), and Tap on Next.
+
   [[/resources/HomeKit-Examples/stage12.jpeg]]
 
+  In this screen we make sure the accessory is going to be set to the correct state, when the button is pressed IF the accessory was OFF, so in this example we turn it ON. As you can see the Accessory is set to OFF state which is wrong we need to turn it ON, so Tap on the accessory icon to toggle the state, and Tap on "DONE"
 
+  You should now see something like this:
+
+  [[/resources/HomeKit-Examples/stage12.jpeg]]
+
+  That the script done, you can now Tap on "NEXT", and you should see something like:
+
+  [[/resources/HomeKit-Examples/stage13.jpeg]]
+
+  then "DONE"
+
+  [[/resources/HomeKit-Examples/stage14.jpeg]]
+
+  Thats it, you can close this window by tapping on the X in the top right corner. Test the stateless switch to see if ot works as expected.
