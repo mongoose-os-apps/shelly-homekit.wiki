@@ -20,3 +20,4 @@
   * [Stateless Toggle Example](Stateless-Toggle-Switch)
 * [[Development]]
   * [[Serial connection]]
+  * [[Internals]]
