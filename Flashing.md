@@ -24,8 +24,8 @@
    and a different web interface at the same device address.
 
   * Script for an automated way to update your devices (see below).
-    * ./flash_shelly.sh hostname  (for single device)
-    * ./flash_shelly.sh -a  (for all devices on the network)
+    * ./flash_shelly.py hostname  (for single device)
+    * ./flash_shelly.py -a  (for all devices on the network)
 
 ***
 
