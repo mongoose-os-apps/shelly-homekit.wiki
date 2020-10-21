@@ -97,7 +97,7 @@ Windows example:
 
 ## Script Fails to run
 
-If the script fails to run becasue of 'Failed to lookup version information` try running one of the following command in a Terminal session to fix the issue.
+If the script fails to run becasue of 'Failed to lookup version information' try running one of the following command in a Terminal session to fix the issue.
 
   * `python3 -c 'import ssl; print(ssl.get_default_verify_paths())'`
 
