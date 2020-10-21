@@ -95,3 +95,12 @@ Windows example:
   * `python3 flash_shelly.py hostname` this will update the device hostname to current firmware version that is available.
   * `python3 flash_shelly.py -m revert hostname` this will revert the device hostname to latest stock firmware version that is available (this can also be used with -a `python3 flash_shelly.py -am revert` to revert all devices on the network).
 
+## Script Fails to run
+
+If the script fails to run becasue of 'Failed to lookup version information` try running one of the following command in a Terminal session to fix the issue.
+
+  * `python3 -c 'import ssl; print(ssl.get_default_verify_paths())'`
+
+  or 
+
+  * `ls -l /etc/ssl/`
