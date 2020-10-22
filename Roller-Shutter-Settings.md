@@ -8,6 +8,8 @@ You should see the curtain moving to the fully open position first, then fully c
 
 After this, position of the curtain can be controlled from the Home app as well as Web UI.
 
+**Note:** If you find curtain positioning accuracy inadequate, please contribute data in the related [issue](https://github.com/mongoose-os-apps/shelly-homekit/issues/204).
+
 ***
 
 **Name:** name of the accessory in HomeKit.
