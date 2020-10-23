@@ -147,5 +147,7 @@ Replace `shelly25-test` with your device host name.
 [Mongoose OS RPC](https://mongoose-os.com/docs/mongoose-os/userguide/rpc.md) and there is REST API for that (along with UART, WebSocket, MQTT and others).
 for HTTP, here's an example:
 
+```
 $ curl http://shelly1-test.local/rpc/Shelly.SetSwitch -d '{"id": 1, "state": true}'
 null
+```
