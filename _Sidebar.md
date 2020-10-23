@@ -21,4 +21,4 @@
 * [[Development]]
   * [[Serial connection]]
   * [[Internals]]
-  * [[API]]
+  * [API](Development#API)
