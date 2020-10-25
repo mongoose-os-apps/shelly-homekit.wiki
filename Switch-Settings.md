@@ -4,7 +4,7 @@
 
 **Status:** shows the status of the output relay (On / Off)
 
-**Button:** turns the relay ON or OFF.
+**[Turn On]/[Turn Off]** button: turns the relay ON or OFF.
 
 **Name:** name of the switch relay in HomeKit.
   * only used if your device has multiple switches, or you enable "Detached" mode.
@@ -37,7 +37,7 @@
   * _SS:_ is the number of seconds
   * _sss:_ is the number of milliseconds.
 
-**[Save] button:** saves settings.
+**[Save]** button: saves settings.
 
 ***
 
