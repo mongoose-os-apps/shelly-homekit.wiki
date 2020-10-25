@@ -4,7 +4,7 @@
 
 **Status:** shows the status of the output relay (On / Off)
 
-**[Turn On]/[Turn Off]** button: turns the relay ON or OFF.
+**[Turn On]** / **[Turn Off]** button: turns the relay ON or OFF.
 
 **Name:** name of the switch relay in HomeKit.
   * only used if your device has multiple switches, or you enable "Detached" mode.
