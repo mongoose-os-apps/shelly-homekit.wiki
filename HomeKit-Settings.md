@@ -15,3 +15,7 @@ This is where you a setup the HomeKit setup code, one needs to be configured bef
    * max number of connections that the device can accept.
 
 **Setup code:** this is the code needed when adding to HomeKit.
+
+**[Save]** button: saves settings.
+
+**[Reset]** button: resets settings.
