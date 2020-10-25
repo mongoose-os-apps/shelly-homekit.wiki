@@ -37,7 +37,7 @@
   * _SS:_ is the number of seconds
   * _sss:_ is the number of milliseconds.
 
-**Save button:** saves settings.
+**[Save] button:** saves settings.
 
 ***
 

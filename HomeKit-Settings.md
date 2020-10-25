@@ -9,8 +9,6 @@ This is where you a setup the HomeKit setup code, one needs to be configured bef
 
 **Paired:** Gives the status if the device has been paired successfully to HomeKit.
 
-**Provisioned:** If the pairing code has been setup successfully.
-
 **Connections:** Is split into 3 sections
    * number of waiting connections HomeKit has requested, but the connection has not yet been established.
    * active number of HomeKit connections, (1 connection is required per iOS/tvOS/HomePod OS/macOS device).
