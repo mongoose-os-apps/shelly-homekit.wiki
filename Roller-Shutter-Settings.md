@@ -16,7 +16,7 @@ After this, position of the curtain can be controlled from the Home app as well 
 
 **Status:** shows the status of the motor (idle, moving and position).
 
-**[Open] / [Close]** buttons: Activates the motor in those directions.
+**[Open]** / **[Close]** buttons: Activates the motor in those directions.
 
 **Calibration:** shows status of calibration.
 
