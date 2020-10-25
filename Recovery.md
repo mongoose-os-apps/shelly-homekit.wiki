@@ -1,4 +1,4 @@
-Device can be recovered from an invalid wifi configuration with one of two methods:
+Device can be recovered from an invalid WiFi configuration with one of two methods:
 
  * On Shelly2.5 press and hold the button for 10 seconds.
  * On most models within first 60 seconds of boot, toggle input switch 10 times in succession.
