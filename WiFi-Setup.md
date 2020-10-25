@@ -2,11 +2,11 @@
 
 ***
 
-**Enable:** Toggle to enable / disable Wifi connection.
+**Enable:** Toggle to enable / disable WiFi connection.
 
-**Wifi network:** SSID of your wifi network.
+**WiFi network:** SSID of your WiFi network.
 
-**Wifi password:** Password of your wifi network.
+**WiFi password:** Password of your WiFi network.
 
 **Status:** 
 * _RSSI:_ Shows the strength of the current connection.
