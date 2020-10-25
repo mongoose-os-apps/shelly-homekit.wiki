@@ -17,3 +17,5 @@ RSSI meaning:
 * -67 -> -70 Good
 * -71 -> -79 Okay
 * -80 -> -90 Bad
+
+**[Save]** button: saves settings.
