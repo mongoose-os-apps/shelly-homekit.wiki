@@ -56,4 +56,4 @@ When "Detached" mode is enabled you should see a new section called "Input 1", y
 
 **Last Event:** this the time when the event was last actioned.
 
-**Save button:** saves settings.
+**[Save]** button: saves settings.
