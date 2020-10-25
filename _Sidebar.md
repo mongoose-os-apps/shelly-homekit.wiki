@@ -13,7 +13,7 @@
     * [Roller Shutter Settings](Roller-Shutter-Settings)
     * [Garage Door Opener Settings](Garage-Door-Opener-Settings)
     * [HomeKit Settings](HomeKit-settings)
-    * [WiFi setup](WiFi-setup)
+    * [WiFi setup](WiFi-Settings)
     * [System Settings](System-Settings)
 * HomeKit
   * [Adding device](Adding-device)
