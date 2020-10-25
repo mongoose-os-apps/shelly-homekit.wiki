@@ -30,9 +30,9 @@ After this, position of the curtain can be controlled from the Home app as well 
 
 **Swap Outputs:** this will swap the relay output to the motor so that you can setup the direction of the motor.  
 
-**Save button:** saves settings.
+**[Save]** button: saves settings.
 
-**Calibration button:** start the calibration process.
+**[Calibrate]** button: start the calibration process.
 
 ***
 
@@ -49,7 +49,7 @@ When "Detached" mode is enabled you should see 2 new sections called "Input 1" a
 
 **Last Event:** this the time when the event was last actioned.
 
-**Save button:** saves settings.
+**[Save]** button: saves settings.
 
 ***
 
