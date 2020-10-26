@@ -15,3 +15,5 @@
 **[Upload]** button: this will flash the selected file you choose to the device.
 
 **Debug Log:** when enabled shows logging information at `http://hostname.local/debug/log`.
+
+**Temperature:** Internal temperature of the device, only available on the Shelly2.5.
