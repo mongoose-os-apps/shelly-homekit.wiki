@@ -179,3 +179,12 @@ id is id of the switch (1 or 2 for devices with 2 switches). null means success,
 $ curl http://shelly1-test.local/rpc/Shelly.SetSwitch -d '{"id": 123, "state": true}'
 {"code":400,"message":"component not found"}
 ```
+
+From version 2.4.1, you can now call these in a weburl as follows:
+
+For GET requests, construct args from query string
+`http://host/rpc/Test.Me?foo=1&bar=false&baz=%22hello+world%22` -> `Test.Me({"foo":1,"bar":false,"baz":"hello world"})`
+
+Nested object are also supported, if quoted properly:
+
+`http://host/rpc/Test.Me?foo=%7B%22bar%22%3Atrue%7D` -> `Test.Me({"foo":{"bar":true}})`
