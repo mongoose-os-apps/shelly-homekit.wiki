@@ -142,6 +142,29 @@ make fs/*.gz && \
 
 Replace `shelly25-test` with your device host name.
 
+
+## Debugging Memory Issues
+
+When chasing a memory leak or corruption issue, using "grown up" tools such as [Address Sanitizer](https://github.com/google/sanitizers/wiki/AddressSanitizer) is invaluable.
+Mongoose OS has a minimal "ubuntu" platform that makes it possible - it doesn't support peripherals but is ideal if you can separate the code you're debugging into something that doesn't require hardware access.
+For Shelly-HomeKit we have a "ShellyU" target that is exactly that - it's a "switch" with no physical connections but with a functioning web interface and HAP support fully working. Running and using it will catch memory corruption and pointer misuse, such as double-free or use-after-free.
+Here's how to build and use it:
+
+On a Ubuntu Linux machine with Clang (`sudo apt-get install clang`) and [Docker CE](https://docs.docker.com/engine/install/ubuntu/) installed, run 
+```
+make ShellyU
+```
+
+Backtraces will be more useful if set symbolizer path in your environment: `export ASAN_SYMBOLIZER_PATH=$(realpath /usr/bin/llvm-symbolizer-*)`. This only needs to be done once per session.
+
+In the main source directory, then run the resulting binary:
+```
+build_ShellyU/objs/shelly-homekit.elf --insecure --chroot build_ShellyU/fs
+```
+
+Go to http://localhost:8080/ to access the web interface, pair, etc. If your firmware does something nasty with a pointer, it will crash and you'll get a full trace.
+Leak check is only performed on graceful exit, so to check if it leaks memory press ctrl-c in the terminal and if it does, you'll get a report.
+
 # API
 
 [Mongoose OS RPC](https://mongoose-os.com/docs/mongoose-os/userguide/rpc.md) and there is REST API for that (along with UART, WebSocket, MQTT and others).
