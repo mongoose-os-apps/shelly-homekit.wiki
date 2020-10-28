@@ -18,6 +18,7 @@
 * HomeKit
   * [Adding device](Adding-device)
   * [Stateless Toggle Example](Stateless-Toggle-Switch)
+  * [Trouble Shooting](Trouble-Shooting)
 * [[Development]]
   * [[Serial connection]]
   * [[Internals]]
