@@ -1,0 +1,2 @@
+# Not Responding in HomeKit.
+
