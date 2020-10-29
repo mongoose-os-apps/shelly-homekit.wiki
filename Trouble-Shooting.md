@@ -14,3 +14,12 @@ If you have an unmanaged switch this might be the problem, since they probably a
 You can try to replace your switch with a managed one where you can tweak these settings.
 
 If you want to read more about this, please look into issue [#215](https://github.com/mongoose-os-apps/shelly-homekit/issues/215)
+
+### You have the WiFi channel set to automatic
+The default for most routers and access points is to have the WiFi channel set to automatic. This might be not your best option.
+You should use some wifi scanner app to figure out which channel is more available around you to avoid unnecessary interference and consequentially drop in connectivity.
+
+Note 1: If you have more than one access point, you can set them both with the same SSID, but be sure to have different non overlapping channels configured there.
+Note 2: On 2,4Ghz networks, the best non overlapping channels are 1, 6 and 11.
+
+If you want to read more about this, please look into issue [#215](https://github.com/mongoose-os-apps/shelly-homekit/issues/215)
