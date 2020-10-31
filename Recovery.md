@@ -5,7 +5,7 @@
 If a device cannot be located on the network it is supposed to connect to, it can be put back into AP mode via the following methods:
 
  * On devices with a physical button press and hold the button for 10 seconds while the device is on.
- * On most models within first 60 seconds of boot, toggle the input 10 times in succession.
+ * On most models within first 30 seconds after boot, toggle the input 10 times in succession.
    * On devices with multiple inputs, use the first input.
 
 This kind of reset will not reset HAP state, if the device was paired before it will remain paired.
