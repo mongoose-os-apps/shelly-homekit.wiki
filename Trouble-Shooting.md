@@ -9,7 +9,7 @@ This can create some issues and it's recommended that you keep separate networks
 
 If you want to read more about this, please look into issue [#215](https://github.com/mongoose-os-apps/shelly-homekit/issues/215)
 
-### You have unmanaged switches in your network
+### You have unmanaged switches in your network, and you have multiple WiFi Access Points.
 If you have an unmanaged switch this might be the problem, since they probably are not handling multicast / MDNS very well.
 You can try to replace your switch with a managed one where you can tweak these settings.
 
