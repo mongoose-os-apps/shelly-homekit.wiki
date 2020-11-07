@@ -1,4 +1,4 @@
-# "No Response" in HomeKit.
+# "No Response" or "Unable to Add Accessor" in HomeKit.
 It seems that most of the situations where you can face "No response" in Home app are due to networking issues.
 
 ![](https://user-images.githubusercontent.com/60665103/96881806-88dfd900-1476-11eb-96e5-a40f2398742d.PNG)
