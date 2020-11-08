@@ -23,3 +23,12 @@ Note 1: If you have more than one access point, you can set them both with the s
 Note 2: On 2,4Ghz networks, the best non overlapping channels are 1, 6 and 11 or if your in UK and hardware supports it 2, 8 and 13. As channel 11 is very close to Zigbee channels.
 
 If you want to read more about this, please look into issue [#215](https://github.com/mongoose-os-apps/shelly-homekit/issues/215)
+
+# Issues with Automations.
+
+If you are having issues with automations not running, start with these tips.
+
+* Are you using a AppleTV as a Hub?, try disabling it as a hub, and preferably use a HomePod or an iPad as a Hub.
+* Make sure you are running the latest OS on your Hub device.
+* Reboot your Hub, and give it at least 5 minutes, before trying your automation again.
+* Delete and Recreate the automation, the automation can become corrupt if you change the automation activator (the device that activates the automation).
