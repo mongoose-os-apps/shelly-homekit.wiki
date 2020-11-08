@@ -19,6 +19,7 @@
   * [Adding device](Adding-device)
   * [Stateless Toggle Example](Stateless-Toggle-Switch)
   * [Trouble Shooting](Trouble-Shooting)
+    *[No Response / Unable To Add Accessory](Trouble-Shooting#no-response-or-unable-to-add-accessory-in-homekit)
 * [[Development]]
   * [[Serial connection]]
   * [[Internals]]
