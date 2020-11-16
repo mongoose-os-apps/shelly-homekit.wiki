@@ -24,6 +24,13 @@ Note 2: On 2,4Ghz networks, the best non overlapping channels are 1, 6 and 11 or
 
 If you want to read more about this, please look into issue [#215](https://github.com/mongoose-os-apps/shelly-homekit/issues/215)
 
+### You have your Shelly's fetching an IP on reboot (default behaviour)
+Having dynamically attributed IPs is the default, but this can have some impact and could be attributed to some erratic behaviour.
+You can/should change your network definitions to make sure your are using static IP addresses, by configuring your router/DHCP.
+
+If you want to read more about this, please look into issue [#108](https://github.com/mongoose-os-apps/shelly-homekit/issues/108)
+
+
 # Issues with Automations.
 
 If you are having issues with automations not running, start with these tips.
