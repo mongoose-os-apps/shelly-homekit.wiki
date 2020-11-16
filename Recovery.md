@@ -8,7 +8,7 @@ If a device cannot be located on the network it is supposed to connect to, it ca
  * On most models within first 30 seconds after boot, toggle the input 10 times in succession.
    * On devices with multiple inputs, use the first input.
 
-This kind of reset will not reset HAP state, if the device was paired before it will remain paired.
+This kind of reset will not reset HAP state, if the device was paired before it will remain paired. Once you have reset the WiFi on the device follow this procedure [here](Device-webUI)
 
 ## From invalid HAP state
 
