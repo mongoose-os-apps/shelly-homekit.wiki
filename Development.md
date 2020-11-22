@@ -187,6 +187,9 @@ For GET requests, construct args from query string
 http://host/rpc/Test.Me?foo=1&bar=false&baz=%22hello+world%22` -> `Test.Me({"foo":1,"bar":false,"baz":"hello world"})
 ```
 
+for example, this will turn on the relay.
+* `http://shelly1-test.local/rpc/Shelly.SetSwitch?id=1&state=true`
+
 Nested object are also supported, if quoted properly:
 ```
 http://host/rpc/Test.Me?foo=%7B%22bar%22%3Atrue%7D` -> `Test.Me({"foo":{"bar":true}})
