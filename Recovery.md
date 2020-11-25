@@ -13,3 +13,12 @@ This kind of reset will not reset HAP state, if the device was paired before it 
 ## From invalid HAP state
 
 If a device does not appear on the list of new devices to be added, this could be due to device being paired already. This is indicated by "Paired: yes" status in the HomeKit settings section of the Web UI. In this case, the right thing to do is to remove the device from the controller it is currently paired to. If that is not possible (e.g. the iDevice it was paired with is no longer accessible), use "Reset" button on the Web UI to reset HAP state and remove all the pairings. This will completely reinitialize the HAP state of the device, including generating new ID, it should appear in the scan results.
+
+## From crash looping or otherwise misbehaving firmware
+
+If firmware won't stay up or is otherwise misbehaving in some way that requires full reset, it can be put into a fail-safe mode: 
+power off the device, press the button and turn the device on. Hold until LED is solid on (not currently available on Shelly 1 as it doesn't have a button or LED, file an issue if you have suggestions on what to do about it).
+
+In this mode device wipes all its configuration, HAP and WiFi and reverts back to AP mode. Bare-bones web interface will be available at http://192.168.33.1/ when connected to the device's AP, it allows uploading new firmware (can be HomeKit or stock).
+
+To exit fail-safe mode, flash new firmware or reboot the device again without holding the button.
