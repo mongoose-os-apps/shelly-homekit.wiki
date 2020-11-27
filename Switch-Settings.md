@@ -22,6 +22,7 @@
   * _Edge:_ means that the relay changes its state every time when the switch also changes. It doesn’t matter if the switch is on or off, it will also toggle the relay state. That’s a good mode if you want to use a wall switch and automations / home app without the effect mentioned above.
   * _Detached:_ the input will be disassociated from the relay, will not affect output in any way and will instead be exposed as a separate Stateless Switch accessory.
   * _Activation:_ use it for motion sensor, any input turns "ON" and resets Auto OFF timer.
+
 **Initial state:** how the relay acts upon power up or reboot.
   * _Off:_ is in OFF position.
   * _On:_ is in ON position
