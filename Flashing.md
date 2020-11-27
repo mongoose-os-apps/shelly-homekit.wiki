@@ -12,7 +12,6 @@
     * Shelly I3: `http://A.B.C.D/ota?url=http://rojer.me/files/shelly/shelly-homekit-ShellyI3.zip`
     * Shelly Plug: `http://A.B.C.D/ota?url=http://rojer.me/files/shelly/shelly-homekit-ShellyPlug.zip`
     * Shelly Plug S: `http://A.B.C.D/ota?url=http://rojer.me/files/shelly/shelly-homekit-ShellyPlugS.zip`
-    * Shelly U: `http://A.B.C.D/ota?url=http://rojer.me/files/shelly/shelly-homekit-ShellyU.zip`
 
  * If everything goes well, after 30 seconds or so you will see LED blinking (see LED indication section [here](LED-indication))
    and a different web interface at the same device address.
