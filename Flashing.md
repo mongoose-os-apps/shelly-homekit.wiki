@@ -2,6 +2,8 @@
 
   * Watch a 2 minute [video](https://www.youtube.com/watch?v=BZc-kp4dDRw).
 
+  * Use the following URLs depending on the device model: 
+
     * Shelly 1: `http://A.B.C.D/ota?url=http://rojer.me/files/shelly/shelly-homekit-Shelly1.zip`
     * Shelly 1L: `http://A.B.C.D/ota?url=http://rojer.me/files/shelly/shelly-homekit-Shelly1L.zip`
     * Shelly 1PM: `http://A.B.C.D/ota?url=http://rojer.me/files/shelly/shelly-homekit-Shelly1PM.zip`
@@ -12,19 +14,7 @@
     * Shelly Plug S: `http://A.B.C.D/ota?url=http://rojer.me/files/shelly/shelly-homekit-ShellyPlugS.zip`
     * Shelly U: `http://A.B.C.D/ota?url=http://rojer.me/files/shelly/shelly-homekit-ShellyU.zip`
 
-   * Download one of the release builds (see [Releases](https://github.com/mongoose-os-apps/shelly-homekit/releases)) or build a firmware package yourself (see [Development](https://github.com/mongoose-os-apps/shelly-homekit/wiki/Development)).
-
- * Upload to a plain HTTP (not HTTPS) server. Use local server, e.g. Mongoose binary.
-
- * Send HTTP request to current device IP with the address of the firmware, 
-   * e.g. navigate your browser to `http://192.168.11.75/ota?url=http://192.168.11.30:8080/build/fw.zip`
-   * `192.168.11.75` is the Shelly device IP, `192.168.11.30:8080` is an HTTP server on local machine.
-
-  * For the impatient, I have latest build of the firmware uploaded to my server:
-    * For Shelly1: `http://rojer.me/files/shelly/shelly-homekit-Shelly1.zip`
-    * For Shelly25: `http://rojer.me/files/shelly/shelly-homekit-Shelly25.zip`
-
- * If everything goes well, after 30 seconds or so you will see led blinking (see LED indication section [here](LED-indication))
+ * If everything goes well, after 30 seconds or so you will see LED blinking (see LED indication section [here](LED-indication))
    and a different web interface at the same device address.
 
   * Script for an automated way to update your devices (see below).
