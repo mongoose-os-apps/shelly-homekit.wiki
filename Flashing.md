@@ -36,7 +36,6 @@
    * [Shelly I3](https://api.shelly.cloud/firmware/SHIX3-1.zip)
    * [Shelly Plug](https://api.shelly.cloud/firmware/SHPLG.zip)
    * [Shelly Plug S](https://api.shelly.cloud/firmware/SHPLG-S.zip)
-   * [Shelly Plug U](https://api.shelly.cloud/firmware/SHPLG-U.zip)
 
  * Script for an automated way to revert your devices to stock firmware (see below).
     * ./flash_shelly.py -m revert hostname
