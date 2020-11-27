@@ -3,10 +3,14 @@
   * Watch a 2 minute [video](https://www.youtube.com/watch?v=BZc-kp4dDRw).
 
     * Shelly 1: `http://A.B.C.D/ota?url=http://rojer.me/files/shelly/shelly-homekit-Shelly1.zip`
+    * Shelly 1L: `http://A.B.C.D/ota?url=http://rojer.me/files/shelly/shelly-homekit-Shelly1L.zip`
     * Shelly 1PM: `http://A.B.C.D/ota?url=http://rojer.me/files/shelly/shelly-homekit-Shelly1PM.zip`
     * Shelly 2: `http://A.B.C.D/ota?url=http://rojer.me/files/shelly/shelly-homekit-Shelly2.zip`
     * Shelly 2.5: `http://A.B.C.D/ota?url=http://rojer.me/files/shelly/shelly-homekit-Shelly25.zip`
+    * Shelly I3: `http://A.B.C.D/ota?url=http://rojer.me/files/shelly/shelly-homekit-ShellyI3.zip`
+    * Shelly Plug: `http://A.B.C.D/ota?url=http://rojer.me/files/shelly/shelly-homekit-ShellyPlug.zip`
     * Shelly Plug S: `http://A.B.C.D/ota?url=http://rojer.me/files/shelly/shelly-homekit-ShellyPlugS.zip`
+    * Shelly U: `http://A.B.C.D/ota?url=http://rojer.me/files/shelly/shelly-homekit-ShellyU.zip`
 
    * Download one of the release builds (see [Releases](https://github.com/mongoose-os-apps/shelly-homekit/releases)) or build a firmware package yourself (see [Development](https://github.com/mongoose-os-apps/shelly-homekit/wiki/Development)).
 
@@ -36,10 +40,14 @@
  * You can revert to stock firmware via the device webUI by clicking the "Revert" button, see [here](System-Settings) 
  * Stock firmware for can be downloaded from the official URL's below, and upload via web interface.:
    * [Shelly 1](https://api.shelly.cloud/firmware/SHSW-1.zip)
+   * [Shelly 1L](https://api.shelly.cloud/firmware/SHSW-L.zip)
    * [Shelly 1PM](https://api.shelly.cloud/firmware/SHSW-PM.zip)
    * [Shelly 2](https://api.shelly.cloud/firmware/SHSW-21.zip)
    * [Shelly 2.5](https://api.shelly.cloud/firmware/SHSW-25.zip)
+   * [Shelly I3](https://api.shelly.cloud/firmware/SHIX3-1.zip)
+   * [Shelly Plug](https://api.shelly.cloud/firmware/SHPLG.zip)
    * [Shelly Plug S](https://api.shelly.cloud/firmware/SHPLG-S.zip)
+   * [Shelly Plug U](https://api.shelly.cloud/firmware/SHPLG-U.zip)
 
  * Script for an automated way to revert your devices to stock firmware (see below).
     * ./flash_shelly.py -m revert hostname
