@@ -36,9 +36,9 @@ Features that are not yet supported:
 
 Reverting to stock firmware is also supported [see here](Flashing#reverting-to-stock-firmware).
 
-***
-
 If you find a bug or would like to request a feature, please have a look at existing [issues](https://github.com/mongoose-os-apps/shelly-homekit/issues) and upvote or file a new one.
+
+***
 
 If you wish to support the project by donating:
 
