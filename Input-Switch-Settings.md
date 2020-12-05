@@ -3,9 +3,9 @@
 **HAP Type:** allows you to choose the type of accessory you would like to be shown in HomeKit.
   * _Disabled:_ Hides the switch from HomeKit.
   * _Stateless Switch:_ This will show a stateless switch in HomeKit.
-  * _Motion Sensor:_ Shown as an motion sensor in HomeKit.
-  * _Occupancy Sensor:_ Shown as a occupancy sensor in HomeKit.
-  * _Contact Sensor:_ Shown as a contact sensor in HomeKit.
+  * _Motion Sensor:_ This will show a motion sensor in HomeKit.
+  * _Occupancy Sensor:_ This will show a occupancy sensor in HomeKit.
+  * _Contact Sensor:_ This will show a contact sensor in HomeKit.
 
 ***
 
