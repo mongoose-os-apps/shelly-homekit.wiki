@@ -35,7 +35,7 @@ These are all used when you are using a "Sensor" attached to the "Input" of your
 
 **Inverted Input:** allows you swap the sensor control of the inputs.
 
-**Input Mode:** type of sensor that will be used.
+**Input Mode:** is for connecting sensors that produce continuous output, "Pulse" is for connecting sensors that output regular pulses.
   * _Level:_ for continuous output sensors, active input state = motion/occupancy detected.
   * _Pulse:_ for sensors that output regular pulses when active. first pulse signals motion/occupancy detection and starts the idle timer. if there are no pulses within the idle timer period, sensor state reverts to inactive.
 
