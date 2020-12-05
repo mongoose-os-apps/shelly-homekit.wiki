@@ -1,0 +1,45 @@
+HAP Type: allows you to choose the type of accessory you would like to be shown in HomeKit.
+
+Disabled: Hides the switch from HomeKit.
+Stateless Switch: This will show a stateless switch in HomeKit.
+Motion Sensor: Shown as an outlet in HomeKit.
+Occupancy Sensor: Shown as a lock in HomeKit.
+Contact Sensor: Shown as a lock in HomeKit.
+
+***
+
+## Stateless Switch
+
+A stateless switch allows you assign HomeKit actions to "Single Press", "Double Press" & "Long Press" or the physical switch, it is recommend to use a "Momentary" switch.
+
+[[/resources/Detatched-Input.png]]
+
+**Name:** name of the switch relay in HomeKit.
+
+**Input Mode:** allows you to choose how the input associated with the switch will be controlling the stateless button in HomeKit.
+  * _Momentary:_ the stateless button is actioned once per press.
+  * _Toggle, on = off = single press:_ generate short press on each switch change, whether it's off -> on or on -> off.
+  * _Toggle, on = single, off = double:_ generate single press for off -> on transition and double press for on -> off transition.
+
+**Last Event:** this the time when the event was last actioned.
+
+**[Save]** button: saves settings.
+
+***
+
+## Motion Sensor / Occupancy Sensor / Contact Sensor
+
+These are all used when you are using a "Sensor" attached to the "Input" of your shelly device. 
+
+**Name:** name of the switch relay in HomeKit.
+
+**Inverted Input:** allows you swap the sensor control of the inputs.
+
+**Input Mode:** text goes here
+  * _Level:_ text goes here.
+  * _Pulse:_ text goes here.
+
+**Last Event:** this the time when input was last actioned.
+
+**[Save]** button: saves settings.
+
