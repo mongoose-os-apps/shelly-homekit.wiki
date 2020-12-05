@@ -10,6 +10,7 @@
   * [[Device webUI]]
     * [General Settings](General-Settings)
     * [Switch Settings](Switch-Settings)
+    * [Input Settings](Switch-Settings#detached-input)
     * [Roller Shutter Settings](Roller-Shutter-Settings)
     * [Garage Door Opener Settings](Garage-Door-Opener-Settings)
     * [HomeKit Settings](HomeKit-settings)
