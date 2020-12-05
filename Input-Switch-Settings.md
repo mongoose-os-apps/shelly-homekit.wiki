@@ -12,7 +12,7 @@ Contact Sensor: Shown as a lock in HomeKit.
 
 A stateless switch allows you assign HomeKit actions to "Single Press", "Double Press" & "Long Press" or the physical switch, it is recommend to use a "Momentary" switch.
 
-[[/resources/Detatched-Input.png]]
+[[/resources/Input-Stateless-Switch-Settings.png]]
 
 **Name:** name of the switch relay in HomeKit.
 
@@ -28,6 +28,8 @@ A stateless switch allows you assign HomeKit actions to "Single Press", "Double 
 ***
 
 ## Motion Sensor / Occupancy Sensor / Contact Sensor
+
+[[/resources/Input-Sensor-Settings.png]]
 
 These are all used when you are using a "Sensor" attached to the "Input" of your shelly device. 
 
