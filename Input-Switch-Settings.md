@@ -1,4 +1,4 @@
-HAP Type: allows you to choose the type of accessory you would like to be shown in HomeKit.
+**HAP Type:** allows you to choose the type of accessory you would like to be shown in HomeKit.
 
 Disabled: Hides the switch from HomeKit.
 Stateless Switch: This will show a stateless switch in HomeKit.
