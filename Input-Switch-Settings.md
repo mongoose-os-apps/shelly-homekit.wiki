@@ -1,3 +1,5 @@
+[[/resources/Input-Settings.png]]
+
 **HAP Type:** allows you to choose the type of accessory you would like to be shown in HomeKit.
 
 Disabled: Hides the switch from HomeKit.
