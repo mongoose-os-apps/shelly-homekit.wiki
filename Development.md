@@ -182,17 +182,13 @@ $ curl http://shelly1-test.local/rpc/Shelly.SetSwitch -d '{"id": 123, "state": t
 
 **From version 2.4.1, you can now call these in a weburl as follows:**
 For GET requests, construct args from query string
-```
-http://host/rpc/Test.Me?foo=1&bar=false&baz=%22hello+world%22` -> `Test.Me({"foo":1,"bar":false,"baz":"hello world"})
-```
+`http://host/rpc/Test.Me?foo=1&bar=false&baz=%22hello+world%22` -> `Test.Me({"foo":1,"bar":false,"baz":"hello world"})`
 
 for example, this will turn on the relay.
 * `http://shelly1-test.local/rpc/Shelly.SetSwitch?id=1&state=true`
 
 Nested object are also supported, if quoted properly:
-```
-http://host/rpc/Test.Me?foo=%7B%22bar%22%3Atrue%7D` -> `Test.Me({"foo":{"bar":true}})
-```
+`http://host/rpc/Test.Me?foo=%7B%22bar%22%3Atrue%7D` -> `Test.Me({"foo":{"bar":true}})`
 
 **From version 2.7.0, you can now call these for a detached inputs.**
 * `http://192.168.3.49/rpc/Shelly.InjectInputEvent?id=1&event=2`
