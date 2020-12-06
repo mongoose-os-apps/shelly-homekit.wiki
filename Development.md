@@ -194,3 +194,10 @@ Nested object are also supported, if quoted properly:
 ```
 http://host/rpc/Test.Me?foo=%7B%22bar%22%3Atrue%7D` -> `Test.Me({"foo":{"bar":true}})
 ```
+
+for a detreached input
+* `http://192.168.3.49/rpc/Shelly.InjectInputEvent?id=1&event=2`
+
+when using this API in conjuction with th stock shelly firmware to sed URL commands, you need to use the IP of the device as below:
+* `http://192.168.3.49/rpc/Shelly.SetSwitch?id=1&state=true`
+* `http://192.168.3.49/rpc/Shelly.InjectInputEvent?id=1&event=2`
