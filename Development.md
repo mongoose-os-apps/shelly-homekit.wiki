@@ -194,6 +194,7 @@ Nested object are also supported, if quoted properly:
 `http://host/rpc/Test.Me?foo=%7B%22bar%22%3Atrue%7D` -> `Test.Me({"foo":{"bar":true}})`
 
 **From version 2.7.0, you can now call these for a detached inputs.**
+* Single press: `event=1`, double press: event=2, long press: event=3
 * `http://shelly1-test.local/rpc/Shelly.InjectInputEvent?id=1&event=2`
 
 When using this API in conjuction with the stock shelly firmware to send URL commands, you need to use the IP of the device:
