@@ -180,8 +180,7 @@ $ curl http://shelly1-test.local/rpc/Shelly.SetSwitch -d '{"id": 123, "state": t
 {"code":400,"message":"component not found"}
 ```
 
-From version 2.4.1, you can now call these in a weburl as follows:
-
+**From version 2.4.1, you can now call these in a weburl as follows:**
 For GET requests, construct args from query string
 ```
 http://host/rpc/Test.Me?foo=1&bar=false&baz=%22hello+world%22` -> `Test.Me({"foo":1,"bar":false,"baz":"hello world"})
@@ -195,7 +194,7 @@ Nested object are also supported, if quoted properly:
 http://host/rpc/Test.Me?foo=%7B%22bar%22%3Atrue%7D` -> `Test.Me({"foo":{"bar":true}})
 ```
 
-From version 2.7.0, you can now call these for a detached inputs.
+**From version 2.7.0, you can now call these for a detached inputs.**
 * `http://192.168.3.49/rpc/Shelly.InjectInputEvent?id=1&event=2`
 
 When using this API in conjuction with th stock shelly firmware to sed URL commands, you need to use the IP of the device as below:
