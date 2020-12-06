@@ -45,16 +45,14 @@
 
 ## Script
 
-There is a Python script works with macOS / Linux (it should also work with windows, but it has yet to be tested). It can be downloaded [here](../archive/master.zip), simply download the zip, unpack and in terminal navigate to the tools folder and run the command. 
+There is a Python script works with macOS / Linux / Windows. It can be downloaded [here](../archive/master.zip), simply download the zip, unpack and in terminal navigate to the tools folder and run the command. 
   * i.e `./flash_script.py -a` will scan your network for all available devices and ask you if you wish to flash the found device(s) to homekit firmware. 
 
-Requirements: Python 3.6 or later.
+Requirements: Python 3.6 or later, Firmware version 2.4.1.
 
 You can do various things with the script see bellow:
 ```
-usage: flash_shelly.py [-h] [-m {homekit,keep,revert}] [-a] [-l] [-e [EXCLUDE [EXCLUDE ...]]] [-n] [-y] [-V VERSION]
-                       [--variant VARIANT] [-v {0,1}]
-                       [hosts [hosts ...]]
+usage: flash-shelly.py [-h] [-m {homekit,keep,revert}] [-a] [-l] [-e [EXCLUDE ...]] [-n] [-y] [-V VERSION] [-c HAP_SETUP_CODE] [--variant VARIANT] [-v {0,1}] [hosts ...]
 
 Shelly HomeKit flashing script utility
 
@@ -67,12 +65,14 @@ optional arguments:
                         Script mode.
   -a, --all             Run against all the devices on the network.
   -l, --list            List info of shelly device.
-  -e [EXCLUDE [EXCLUDE ...]], --exclude [EXCLUDE [EXCLUDE ...]]
+  -e [EXCLUDE ...], --exclude [EXCLUDE ...]
                         Exclude hosts from found devices.
   -n, --assume-no       Do a dummy run through.
   -y, --assume-yes      Do not ask any confirmation to perform the flash.
   -V VERSION, --version VERSION
                         Force a particular version.
+  -c HAP_SETUP_CODE, --hap-setup-code HAP_SETUP_CODE
+                        Configure HomeKit setup code, after flashing.
   --variant VARIANT     Prerelease variant name.
   -v {0,1}, --verbose {0,1}
                         Enable verbose logging level.
