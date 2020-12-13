@@ -7,14 +7,16 @@ Firmware is mased on Mongoose OS, please download and install the mos utility fr
 
 ## Wiring
 
- * Pinouts: [Shelly1](https://shelly.cloud/wp-content/uploads/2020/06/shelly1_pinout.jpg) [Shelly2.5](https://shelly.cloud/wp-content/uploads/2020/06/pin_out.png).
+ * *Very Important:* Make sure Shelly is unplugged from the mains. It will be powered by USB during flashing.
+   Never connect serial connection and mains at the same time! Flash, disconnect serial, then turn on mains.
+   Shelly is NOT an isolated device, repeat: **NEVER CONNECT SHELLY SERIAL AND MAINS CONNECTION AT THE SAME TIME OR BAD THINGS WILL HAPPEN**.
+   You've been warned.
+
+ * Pinouts: [Shelly1](https://shelly.cloud/wp-content/uploads/2020/06/shelly1_pinout.jpg) [Shelly 1L](https://raw.githubusercontent.com/wiki/mongoose-os-apps/shelly-homekit/resources/Shelly1L-serial-pinout.jpg) [Shelly2.5](https://shelly.cloud/wp-content/uploads/2020/06/pin_out.png).
 
    * Essentially the same, except Shelly2.5 also exposes RST pin
 
  * You will need a USB-to-serial converter, any dongle will do, as long as it has RX and TX pins and uses 3.3V TTL level. We will use one based on FT232 chip.
-
- * *Important:* Make sure your Shelly is unplugged from the mains. It will be powered by USB during flashing.
-   Never connect serial connection and mains at the same time! Flash, disconnect serial, then turn on mains.
 
  * Making the connections
    * Shelly1 uses a standard 2.5mm pitch connector and you can use standard jumper wires.
@@ -27,7 +29,7 @@ Firmware is mased on Mongoose OS, please download and install the mos utility fr
      * GPIO0 - GND
        * This connection makes ESP8266 boot into flash loader at power up.
 
-   * See [this photo](resources/Shelly1-serial.jpg)
+   * See [this photo](https://raw.githubusercontent.com/wiki/mongoose-os-apps/shelly-homekit/resources/Shelly1-serial.jpg)
      * Blue wire is the GPIO0 pin and is connected to an extra GND pin on the converter.
 
 ## Checking connectivity
