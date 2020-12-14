@@ -192,5 +192,5 @@ and for a detached input.
 * `http://shelly1-test.local/rpc/Shelly.SetState?id=1&event=2`
 
 When using this API in conjuction with the stock shelly firmware to send URL commands, you need to use the IP of the device:
-* `http://192.168.3.49/rpcShelly.SetState?id=1&type=0&state=%7b%22state%22%3atrue%7d`
+* `http://192.168.3.49/rpc/Shelly.SetState?id=1&type=0&state=%7b%22state%22%3atrue%7d`
 * `http://192.168.3.49/rpc/Shelly.InjectInputEvent?id=1&event=2`
