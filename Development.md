@@ -165,43 +165,32 @@ build_ShellyU/objs/shelly-homekit.elf --insecure --chroot build_ShellyU/fs
 Go to http://localhost:8080/ to access the web interface, pair, etc. If your firmware does something nasty with a pointer, it will crash and you'll get a full trace.
 Leak check is only performed on graceful exit, so to check if it leaks memory press ctrl-c in the terminal and if it does, you'll get a report.
 
-# API
+# API from 2.7.0 onwards.
 
 [Mongoose OS RPC](https://mongoose-os.com/docs/mongoose-os/userguide/rpc.md) and there is REST API for that (along with UART, WebSocket, MQTT and others).
 for HTTP, here's an example:
 ```
-$ curl http://shelly1-test.local/rpc/Shelly.SetSwitch -d '{"id": 1, "state": true}'
+$ curl http://shelly1-test.local/rpc/Shelly.SetState -d '{"id": 1, "type": 0, "state": {"state": true}}'
 null
 ```
 
 id is id of the switch (1 or 2 for devices with 2 switches). null means success, in case of error you'll get an error code and message:
 ```
-$ curl http://shelly1-test.local/rpc/Shelly.SetSwitch -d '{"id": 123, "state": true}'
+$ curl http://shelly1-test.local/rpc/Shelly.SetSwitch -d '{"id": 123, "type": 0, "state": {"state": true}}'
 {"code":400,"message":"component not found"}
 ```
 
-**From version 2.4.1, you can now call these in a weburl as follows:**
+You will need to find the switch type you are try to control, those can be found [here]( https://github.com/mongoose-os-apps/shelly-homekit/blob/16fc1fcf444a6e69437d7f18a48ff119536fbca5/src/shelly_component.hpp#L26).
 
-For GET requests, construct args from query string
+**You can call these in a weburl as follows:**
 
-`http://host/rpc/Test.Me?foo=1&bar=false&baz=%22hello+world%22` -> `Test.Me({"foo":1,"bar":false,"baz":"hello world"})`
+For GET requests, construct args from query string, for example, this will turn on the relay.
+* `http://shelly1-test.local/rpc/Shelly.SetState?id=1&type=0&state=%7b%22state%22%3atrue%7d`
 
-for example, this will turn on the relay.
-* `http://shelly1-test.local/rpc/Shelly.SetSwitch?id=1&state=true`
-
-Nested object are also supported, if quoted properly:
-
-`http://host/rpc/Test.Me?foo=%7B%22bar%22%3Atrue%7D` -> `Test.Me({"foo":{"bar":true}})`
-
-**From version 2.7.0, API has changed slightly to the following:**
-
-for example, this will turn on the relay.
-* `http://shelly1-test.local/rpc/Shelly.SetState?id=1&state=true`
-
-you can now call these for a detached inputs.**
+and for a detached input.
 * Single press: `event=1`, Double press: `event=2`, Long press: `event=3`
 * `http://shelly1-test.local/rpc/Shelly.SetState?id=1&event=2`
 
 When using this API in conjuction with the stock shelly firmware to send URL commands, you need to use the IP of the device:
-* `http://192.168.3.49/rpc/Shelly.SetState?id=1&state=true`
-* `http://192.168.3.49/rpc/Shelly.SetState?id=1&event=2`
+* `http://192.168.3.49/rpcShelly.SetState?id=1&type=0&state=%7b%22state%22%3atrue%7d`
+* `http://192.168.3.49/rpc/Shelly.InjectInputEvent?id=1&event=2`
