@@ -31,6 +31,10 @@
 
 **Auto off:** Toggle to enable or disable auto off, when enabled this will automatically turn off the relay after a user set period of time.
 
+  When Input Mode is Momentary:
+  * _Short Press:_ Turns on the relay and activates the auto off.
+  * _Long Press:_ Turns on the relay, but bypasses the auto off, for this action only.
+
 **Auto off delay:** the delay time before the relay turns off, format is D:HH:MM:SS.sss
   * _D:_ is the number of days
   * _HH:_ is the numbers of hours
