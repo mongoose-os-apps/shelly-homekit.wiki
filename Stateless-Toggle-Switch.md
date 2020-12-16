@@ -100,4 +100,4 @@ Now we can start creating our toggle state,
 
   then "DONE"
 
-  Thats it, you can close this window by tapping on the X in the top right corner. Test the stateless switch to see if ot works as expected.
+  Thats it, you can close this window by tapping on the X in the top right corner. Test the stateless switch to see if it works as expected.
