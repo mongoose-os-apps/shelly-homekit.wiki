@@ -165,9 +165,10 @@ build_ShellyU/objs/shelly-homekit.elf --insecure --chroot build_ShellyU/fs
 Go to http://localhost:8080/ to access the web interface, pair, etc. If your firmware does something nasty with a pointer, it will crash and you'll get a full trace.
 Leak check is only performed on graceful exit, so to check if it leaks memory press ctrl-c in the terminal and if it does, you'll get a report.
 
-# API from 2.7.0 onwards.
+# API
 
-[Mongoose OS RPC](https://mongoose-os.com/docs/mongoose-os/userguide/rpc.md) and there is REST API for that (along with UART, WebSocket, MQTT and others).
+[Mongoose OS RPC](https://mongoose-os.com/docs/mongoose-os/userguide/rpc.md) and there is REST API for that (along with UART, WebSocket, MQTT and others), this requires firmware version 2.7.0 or above.
+
 for HTTP, here's an example:
 ```
 $ curl http://shelly1-test.local/rpc/Shelly.SetState -d '{"id": 1, "type": 0, "state": {"state": true}}'
