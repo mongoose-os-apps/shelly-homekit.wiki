@@ -190,7 +190,7 @@ For GET requests, construct args from query string, for example, this will turn 
 
 and for a detached input.
 * Single press: `event=1`, Double press: `event=2`, Long press: `event=3`
-* `http://shelly1-test.local/rpc/Shelly.SetState?id=1&event=2`
+* `http://shelly1-test.local/rpc/Shelly.InjectInputEvent?id=1&event=2`
 
 When using this API in conjuction with the stock shelly firmware to send URL commands, you need to use the IP of the device:
 * `http://192.168.3.49/rpc/Shelly.SetState?id=1&type=0&state=%7b%22state%22%3atrue%7d`
