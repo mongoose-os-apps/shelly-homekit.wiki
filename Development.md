@@ -189,7 +189,7 @@ For GET requests, construct args from query string, for example, this will turn 
 * `http://shelly1-test.local/rpc/Shelly.SetState?id=1&type=0&state=%7b%22state%22%3atrue%7d`
 
 example for Garage Door Opener:
-* `http://shelly1-test.local/rpc/Shelly.SetState?id=1&type=5&state=%7b%22toggle%22%3atrue%7d
+* `http://shelly1-test.local/rpc/Shelly.SetState?id=1&type=5&state=%7b%22toggle%22%3atrue%7d`
 
 and for a detached input.
 * Single press: `event=1`, Double press: `event=2`, Long press: `event=3`
