@@ -93,7 +93,7 @@ Windows example:
 
 ## Script Fails to run
 
-If the script fails to run becasue of 'Failed to lookup version information' try running following commands in a Terminal session to fix the issue.
-
-  * `python3 -c 'import ssl; print(ssl.get_default_verify_paths())'`
-  * `ls -l /etc/ssl/`
+If the script fails to run becasue of 'Failed to lookup version information' and you are are running on macOS try the following:
+* In the finder navigate to Applications/Python 3.x (x being the full python version you have installed i.e. Python 3.9)
+* If you see a icon named "Install Certificates.command", double click on it.
+* now try script again.
