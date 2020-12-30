@@ -50,7 +50,7 @@ There is a Python script works with macOS / Linux / Windows. It can be downloade
 
 Requirements: Python 3.6 or later, Firmware version 2.1 or later.
 
-You can do various things with the script see bellow:
+You can do various things with the script see below:
 ```
 usage: flash-shelly.py [-h] [-m {homekit,keep,revert}] [-a] [-l] [-e [EXCLUDE ...]] [-n] [-y] [-V VERSION] [-c HAP_SETUP_CODE] [--variant VARIANT] [-v {0,1}] [hosts ...]
 
