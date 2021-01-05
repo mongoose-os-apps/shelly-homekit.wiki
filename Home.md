@@ -11,11 +11,13 @@ Summary of supported devices and features:
    * Switch/lock/outlet
    * Stateless input
    * Garage door opener mode
+   * power measurement [Shelly 1PM](https://shelly.cloud/products/shelly-1pm-smart-home-automation-relay/)
  * [Shelly 1L](https://shelly.cloud/products/shelly-1l-single-wire-smart-home-automation-relay/)
    * Switch/lock/outlet
    * Stateless input
  * [Shelly Plug](https://shelly.cloud/products/shelly-plug-smart-home-automation-device/), [Shelly Plug S](https://shelly.cloud/products/shelly-plug-s-smart-home-automation-device/)
    * Switch/lock/outlet
+   * power measurement
  * Shelly 2
    * Switch/lock/outlet
    * Stateless input
@@ -30,7 +32,7 @@ Summary of supported devices and features:
    * Stateless input
 
 Features that are not yet supported:
- * Shelly 1L, 1PM, 2, Plug, Plug S: power measurement
+ * Shelly 1L, 2: power measurement
  * Cloud connections: no Shelly Cloud, no MQTT
  * Remote actions (web hooks)
 
