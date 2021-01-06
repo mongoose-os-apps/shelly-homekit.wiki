@@ -52,7 +52,7 @@ Requirements: Python 3.6 or later, Firmware version 2.1 or later.
 
 You can do various things with the script see below:
 ```
-usage: flash-shelly.py [-h] [-m {homekit,keep,revert}] [-a] [-l] [-e [EXCLUDE ...]] [-n] [-y] [-V VERSION] [-c HAP_SETUP_CODE] [--variant VARIANT] [-v {0,1}] [hosts ...]
+usage: flash-shelly.py [-h] [-m {homekit,keep,revert}] [-a] [-q] [-l] [-e [EXCLUDE ...]] [-n] [-y] [-V VERSION] [-c HAP_SETUP_CODE] [--variant VARIANT] [--file FILE] [-v {0,1}] [hosts ...]
 
 Shelly HomeKit flashing script utility
 
@@ -64,6 +64,7 @@ optional arguments:
   -m {homekit,keep,revert}, --mode {homekit,keep,revert}
                         Script mode.
   -a, --all             Run against all the devices on the network.
+  -q, --quiet           Only include upgradeable shelly devices.
   -l, --list            List info of shelly device.
   -e [EXCLUDE ...], --exclude [EXCLUDE ...]
                         Exclude hosts from found devices.
@@ -74,6 +75,7 @@ optional arguments:
   -c HAP_SETUP_CODE, --hap-setup-code HAP_SETUP_CODE
                         Configure HomeKit setup code, after flashing.
   --variant VARIANT     Prerelease variant name.
+  --file FILE           File / URL to flash.
   -v {0,1}, --verbose {0,1}
                         Enable verbose logging level.
 ```
