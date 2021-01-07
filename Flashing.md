@@ -17,8 +17,8 @@
    and a different web interface at the same device address.
 
   * Script for an automated way to update your devices (see below).
-    * ./flash_shelly.py hostname  (for single device)
-    * ./flash_shelly.py -a  (for all devices on the network)
+    * ./flash-shelly.py hostname  (for single device)
+    * ./flash-shelly.py -a  (for all devices on the network)
 
 ***
 
@@ -38,7 +38,7 @@
    * [Shelly Plug S](https://api.shelly.cloud/firmware/SHPLG-S.zip)
 
  * Script for an automated way to revert your devices to stock firmware (see below).
-    * ./flash_shelly.py -m revert hostname
+    * ./flash-shelly.py -m revert hostname
 
 
 ***
@@ -46,7 +46,7 @@
 ## Script
 
 There is a Python script works with macOS / Linux / Windows. It can be downloaded [here](../archive/master.zip), simply download the zip, unpack and in terminal navigate to the tools folder and run the command. 
-  * i.e `./flash_script.py -a` will scan your network for all available devices and ask you if you wish to flash the found device(s) to homekit firmware. 
+  * i.e `./flash-script.py -a` will scan your network for all available devices and ask you if you wish to flash the found device(s) to homekit firmware. 
 
 Requirements: Python 3.6 or later, Firmware version 2.1 or later.
 
@@ -81,17 +81,17 @@ optional arguments:
 ```
 
 macOS / Linux example:
-  * `./flash_shelly.py -la` this will list all available shelly devices and report the current firmware version that is available.
-  * `./flash_shelly.py -am keep` this will update all available shelly devices on the current firmware type (Stock or HomeKit) to latest version.
-  * `./flash_shelly.py hostname` this will update the device hostname to current firmware version that is available.
-  * `./flash_shelly.py -m revert hostname` this will revert the device hostname to latest stock firmware version that is available (this can also be used with -a `./flash_shelly.py -am revert` to revert all devices on the network).
+  * `./flash-shelly.py -la` this will list all available shelly devices and report the current firmware version that is available.
+  * `./flash-shelly.py -am keep` this will update all available shelly devices on the current firmware type (Stock or HomeKit) to latest version.
+  * `./flash-shelly.py hostname` this will update the device hostname to current firmware version that is available.
+  * `./flash-shelly.py -m revert hostname` this will revert the device hostname to latest stock firmware version that is available (this can also be used with -a `./flash-shelly.py -am revert` to revert all devices on the network).
 
 
 Windows example:
-  * `python3 flash_shelly.py -la` this will list all available shelly devices and report the current firmware version that is available.
-  * `python3 flash_shelly.py -am keep` this will update all available shelly devices on the current firmware type (Stock or HomeKit) to latest version.
-  * `python3 flash_shelly.py hostname` this will update the device hostname to current firmware version that is available.
-  * `python3 flash_shelly.py -m revert hostname` this will revert the device hostname to latest stock firmware version that is available (this can also be used with -a `python3 flash_shelly.py -am revert` to revert all devices on the network).
+  * `python3 flash-shelly.py -la` this will list all available shelly devices and report the current firmware version that is available.
+  * `python3 flash-shelly.py -am keep` this will update all available shelly devices on the current firmware type (Stock or HomeKit) to latest version.
+  * `python3 flash-shelly.py hostname` this will update the device hostname to current firmware version that is available.
+  * `python3 flash-shelly.py -m revert hostname` this will revert the device hostname to latest stock firmware version that is available (this can also be used with -a `python3 flash-shelly.py -am revert` to revert all devices on the network).
 
 ## Script Fails to run
 
