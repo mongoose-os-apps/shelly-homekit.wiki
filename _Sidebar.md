@@ -22,6 +22,7 @@
   * [Trouble Shooting](Trouble-Shooting)
     * [No Response / Unable To Add Accessory](Trouble-Shooting#no-response-or-unable-to-add-accessory-in-homekit)
     * [Issues with Automations](Trouble-Shooting#issues-with-automations)
+  * [Tips & Tricks](Tips-&-Tricks)
 * [[Development]]
   * [[Serial connection]]
   * [[Internals]]
