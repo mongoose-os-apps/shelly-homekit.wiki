@@ -1,6 +1,6 @@
 ## Slow responding devices:
 
-If you have a device that always shows "Updating" when you open the Home app or moving from room to room, or is slow to respond after pressing the tile. Try the following:
+If you have a device that always shows "Updating" (longer then few seconds, this can be normal) when you open the Home app or moving from room to room, or is slow to respond after pressing the tile. Try the following:
 
 * 1. Remove the device from HomeKit, by long pressing on the tile, scroll to the bottom and choose "Remove Accessory"
 * 2. Goto the webUI of the device and use the "Reset" button the HomeKit Settings, and then resave a HomeKit code.
