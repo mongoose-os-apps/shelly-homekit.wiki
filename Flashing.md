@@ -52,8 +52,8 @@ Requirements: Python 3.6 or later, Firmware version 2.1 or later.
 
 You can do various things with the script see below:
 ```
-usage: flash-shelly.py [-h] [-m {homekit,keep,revert}] [-a] [-q] [-l] [-e [EXCLUDE ...]] [-n] [-y] [-V VERSION]
-                       [-c HAP_SETUP_CODE] [-v {0,1,2,3,4,5}] [--variant VARIANT] [--log-file LOG_FILENAME]
+usage: flash-shelly.py [-h] [-m {homekit,keep,revert}] [-t {homekit,stock,all}] [-a] [-q] [-l] [-e [EXCLUDE ...]] [-n] [-y] [-V VERSION] [--variant VARIANT] [-c HAP_SETUP_CODE] [--ip-type {dhcp,static}]
+                       [--ip IPV4_IP] [--gw IPV4_GW] [--mask IPV4_MASK] [--dns IPV4_DNS] [-v {0,1,2,3,4,5}] [--log-file LOG_FILENAME]
                        [hosts ...]
 
 Shelly HomeKit flashing script utility
@@ -65,6 +65,8 @@ optional arguments:
   -h, --help            show this help message and exit
   -m {homekit,keep,revert}, --mode {homekit,keep,revert}
                         Script mode.
+  -t {homekit,stock,all}, --type {homekit,stock,all}
+                        Limit scan to current firmware type.
   -a, --all             Run against all the devices on the network.
   -q, --quiet           Only include upgradeable shelly devices.
   -l, --list            List info of shelly device.
@@ -74,14 +76,19 @@ optional arguments:
   -y, --assume-yes      Do not ask any confirmation to perform the flash.
   -V VERSION, --version VERSION
                         Force a particular version.
+  --variant VARIANT     Prerelease variant name.
   -c HAP_SETUP_CODE, --hap-setup-code HAP_SETUP_CODE
                         Configure HomeKit setup code, after flashing.
+  --ip-type {dhcp,static}
+                        Configure static IP
+  --ip IPV4_IP          set IP address
+  --gw IPV4_GW          set Gateway IP address
+  --mask IPV4_MASK      set Subnet mask address
+  --dns IPV4_DNS        set DNS IP address
   -v {0,1,2,3,4,5}, --verbose {0,1,2,3,4,5}
                         Enable verbose logging 0=critical, 1=error, 2=warning, 3=info, 4=debug, 5=trace.
-  --variant VARIANT     Prerelease variant name.
   --log-file LOG_FILENAME
-                        Create output log file with chosen filename.
-```
+                        Create output log file with chosen filename.```
 
 macOS / Linux example:
   * `./flash-shelly.py -la` this will list all available shelly devices and report the current firmware version that is available.
