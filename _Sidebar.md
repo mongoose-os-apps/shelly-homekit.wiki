@@ -27,5 +27,5 @@
 * [[Development]]
   * [[Serial connection]]
   * [[Internals]]
-  * [Web UI Development](Development#web-ui-development)
+  * [Web UI development](Development#web-ui-development)
   * [API](Development#API)
