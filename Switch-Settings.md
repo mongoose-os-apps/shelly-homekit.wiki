@@ -4,7 +4,7 @@
 
 **Status:** Toggle button controls the relay ON or OOFF.
 
-**Power:** Shows the current / used power usages.
+**Power:** Shows the current / total used power usages.
 
 **Name:** name of the switch relay in HomeKit.
   * only used if your device has multiple switches, or you enable "Detached" mode.
