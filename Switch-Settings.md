@@ -23,7 +23,7 @@
   * _Detached:_ the input will be disassociated from the relay, will not affect output in any way and will instead be exposed as a separate Stateless Switch accessory.
   * _Activation:_ use it for motion sensor, any input turns "ON" and resets Auto OFF timer.
 
-**Inverted Input:** This swaps the input method to Closed circuit to OPEN, and Open circuit to CLOSED.
+**Inverted Input:** This swaps the input method to Closed circuit to OPEN -> from Closed circuit to OPEN.
 
 **Initial state:** how the relay acts upon power up or reboot.
   * _Off:_ is in OFF position.
