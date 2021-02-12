@@ -16,7 +16,7 @@
     * [HomeKit Settings](HomeKit-settings)
     * [WiFi Settings](WiFi-Settings)
     * [System Settings](System-Settings)
-    * [Firmware](Firmware)
+    * [Firmware Settings](Firmware)
 * HomeKit
   * [Adding device](Adding-device)
   * [Stateless Toggle Example](Stateless-Toggle-Switch)
