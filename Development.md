@@ -130,6 +130,7 @@ Making UI changes can be done without rebuilding and reflashing entire firmware.
 
 After making a change to files in [fs_src](https://github.com/mongoose-os-apps/shelly-homekit/blob/master/fs_src), open the index, html file in a web browser, when you see the following dialog:
 [[/resources/enter-host-of-shelly.jpg]]
+
 enter the hostname or ip address of the shelly device you want to test the new file on, you should now see your changes.
 
 ## Debugging Memory Issues
