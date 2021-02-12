@@ -2,9 +2,9 @@
 
 ***
 
-**Status:** shows the status of the output relay (On / Off)
+**Status:** Toggle button controls the relay ON or OOFF.
 
-**[Turn On]** / **[Turn Off]** button: turns the relay ON or OFF.
+**Power:** Shows the current / used power usages.
 
 **Name:** name of the switch relay in HomeKit.
   * only used if your device has multiple switches, or you enable "Detached" mode.
@@ -22,6 +22,8 @@
   * _Edge:_ means that the relay changes its state every time when the switch also changes. It doesn’t matter if the switch is on or off, it will also toggle the relay state. That’s a good mode if you want to use a wall switch and automations / home app without the effect mentioned above.
   * _Detached:_ the input will be disassociated from the relay, will not affect output in any way and will instead be exposed as a separate Stateless Switch accessory.
   * _Activation:_ use it for motion sensor, any input turns "ON" and resets Auto OFF timer.
+
+**Inverted Input:** This swaps the input method to Closed circuit to OPEN, and Open circuit to CLOSED.
 
 **Initial state:** how the relay acts upon power up or reboot.
   * _Off:_ is in OFF position.
@@ -42,6 +44,8 @@
   * _SS:_ is the number of seconds
   * _sss:_ is the number of milliseconds.
 
+**State LED:** Turns On / Off the LED Status indicator on the device.
+
 **[Save]** button: saves settings.
 
 ***
@@ -59,6 +63,8 @@ When "Detached" mode is enabled you should see a new section called "Input 1", y
   * _Toggle, on = off = single press:_ generate short press on each switch change, whether it's off -> on or on -> off.
   * _Toggle, on = single, off = double:_ generate single press for off -> on transition and double press for on -> off transition.
 
-**Last Event:** this the time when the event was last actioned.
+**Inverted Input:** This swaps the input method to Closed circuit to OPEN, and Open circuit to CLOSED.
+
+**Last Event:** Shows the time when the event was last actioned and what type of event.
 
 **[Save]** button: saves settings.
