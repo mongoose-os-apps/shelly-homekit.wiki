@@ -4,9 +4,9 @@
 
 **Version:** shows the current version installed.
 
-**Update:** checks to see if there is any new firmware available.
+**[Update]** button: checks to see if there is any new firmware available.
 
-**Revert to stock:** reverts the device to the stock Shelly firmware.
+**[Revert]** button: reverts the device to the stock Shelly firmware.
 
 **Update from file:** allows you to select a zip file to manually update the firmware.
 
