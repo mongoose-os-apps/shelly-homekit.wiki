@@ -54,37 +54,3 @@
 **State LED:** Turns On / Off the LED Status indicator on the device.
 
 **[Save]** button: saves settings.
-
-***
-
-## Detached Input
-
-When "Detached" mode is enabled you should see a new section called "Input 1", you will see this new section for each switch you enable "Detached" mode for. To use "Detached" mode we recommend using a Momentary type physical switch.
-
-[[/resources/Detatched-Input.png]]
-
-**Name:** name of the switch relay in HomeKit.
-
-**HAP Type:** allows you to choose the type of accessory you would like to be shown in HomeKit.
-  * _Stateless Switch:_ will be shown as a stateless switch accessory in HomeKit.
-  * _Motion Sensor:_ will be shown as a motion sensor accessory in HomeKit
-  * _Occupancy Sensor:_ will be shown as a occupancy sensor accessory in HomeKit
-  * _Contact Sensor:_ will be shown as a contact sensor accessory in HomeKit
-  * _Doorbell:_ will be shown as a doorbell accessory in HomeKit
-
-**Input Mode:** allows you to choose how the input associated with the switch will be controlling the stateless button in HomeKit (only shown when HAP Type for Stateless Switch).
-  * _Momentary:_ the stateless button is actioned once per press.
-  * _Toggle, on = off = single press:_ generate short press on each switch change, whether it's off -> on or on -> off.
-  * _Toggle, on = single, off = double:_ generate single press for off -> on transition and double press for on -> off transition.
-
-**Inverted Input:** This swaps the input method to Closed circuit to OPEN, and Open circuit to CLOSED.
-
-**Input Mode:** Choose what type of sensor you will be using (this is only shown when HAP Type is Montion Sensor, Occupancy Sensor, Contact Sensor and Doorbell).
-  * _Level:_
-  * _Pulse:_
-
-**Last Event:** Shows the time when the event was last actioned and what type of event (this is only shown when HAP Type is Stateless Switch).
-
-**Status:** Shows the last status on the accessory.
-
-**[Save]** button: saves settings.
