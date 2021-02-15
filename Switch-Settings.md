@@ -15,6 +15,13 @@
   * _Switch:_ Shown as a switch in HomeKit.
   * _Outlet:_ Shown as an outlet in HomeKit.
   * _Lock:_ Shown as a lock in HomeKit.
+  * Valve:_ Shown as a water Valve in HomeKit (other options available in 'Valve Type'.
+
+**Valve Type Type:** allows you to choose the type of water accessory you would like to be shown in HomeKit (this only avaible when HAP Type is set to 'Valve'.
+  * _Generic Valve:_ Shown as a garden tap in HomeKit.
+  * _Irrigation:_ Shown as a Sprinkler Irrigation in HomeKit.
+  * _Shower Head:_ Shown as an Bathroom Shower in HomeKit.
+  * _Water Faucet:_ Shown as an Kitchen Tap / Faucet in HomeKit.
 
 **Input Mode:** allows you to choose how the input associated with the switch will be controlling the relay (this is not present on devices like Plugs, that have no external input control).
   * _Momentary:_ push button that is only engaged while it is being depressed. The relay state changes once per press.
