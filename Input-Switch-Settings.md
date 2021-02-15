@@ -6,6 +6,7 @@
   * _Motion Sensor:_ This will show a motion sensor in HomeKit.
   * _Occupancy Sensor:_ This will show a occupancy sensor in HomeKit.
   * _Contact Sensor:_ This will show a contact sensor in HomeKit.
+  * _Doorbell:_ This will show a doorbell accessory in HomeKit
 
 ***
 
@@ -28,7 +29,7 @@ A stateless switch allows you assign HomeKit actions to "Single Press", "Double 
 
 ***
 
-## Motion Sensor / Occupancy Sensor / Contact Sensor
+## Motion Sensor / Occupancy Sensor / Contact Sensor / Doorbell
 
 [[/resources/Input-Sensor-Settings.png]]
 
@@ -42,7 +43,7 @@ These are all used when you are using a "Sensor" attached to the "Input" of your
   * _Level:_ for continuous output sensors, active input state = motion/occupancy detected.
   * _Pulse:_ for sensors that output regular pulses when active. first pulse signals motion/occupancy detection and starts the idle timer. if there are no pulses within the idle timer period, sensor state reverts to inactive.
 
-**Last Event:** this the time the sensor detected something.
+**Status:** this shows the time the sensor detected something.
 
 **[Save]** button: saves settings.
 
