@@ -51,6 +51,6 @@
   * _SS:_ is the number of seconds
   * _sss:_ is the number of milliseconds.
 
-**State LED:** Turns On / Off the LED Status indicator on the device (not availible on Shelly1).
+**State LED:** Turns On / Off the LED Status indicator on the device (not available on Shelly1).
 
 **[Save]** button: saves settings.
