@@ -17,7 +17,7 @@
   * _Lock:_ Shown as a lock in HomeKit.
   * Valve:_ Shown as a water Valve in HomeKit (other options available in 'Valve Type'.
 
-**Valve Type:** allows you to choose the type of water accessory you would like to be shown in HomeKit (this is only avaible when HAP Type is set to 'Valve').
+**Valve Type:** allows you to choose the type of water accessory you would like to be shown in HomeKit (this is only available when HAP Type is set to 'Valve').
   * _Generic Valve:_ Shown as a garden tap in HomeKit.
   * _Irrigation:_ Shown as a Sprinkler Irrigation in HomeKit.
   * _Shower Head:_ Shown as an Bathroom Shower in HomeKit.
