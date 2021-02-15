@@ -2,18 +2,12 @@
 
 ***
 
-**Device:** shows the Shelly device model and id.
+**Model:** shows the model name of the devices.
 
-**Version:** shows the current version installed.
+**Device Id:** shows the Shelly device model and id.
 
-**Update:** checks to see if there is any new firmware available.
-
-**Revert to stock:** reverts the device to the stock Shelly firmware.
-
-**Update from file:** allows you to select a zip file to manually update the firmware.
-
-**[Upload]** button: this will flash the selected file you choose to the device.
-
-**Debug Log:** when enabled shows logging information at `http://hostname.local/debug/log`.
+**Uptime:** show how long the device has been powered on.
 
 **Temperature:** Internal temperature of the device, only available on the Shelly2.5.
+
+**Debug Log:** when enabled shows logging information at `http://hostname.local/debug/log`.
