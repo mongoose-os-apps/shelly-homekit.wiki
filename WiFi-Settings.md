@@ -16,7 +16,7 @@
 * -71 -> -79 Okay
 * -80 -> -90 Bad
 
-**Host:** Showsthe hostname of the device.
+**Host:** Shows the hostname of the device.
 
 **IP:** Shows the local IP of the current connection.
 
