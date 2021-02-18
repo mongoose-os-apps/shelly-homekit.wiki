@@ -90,7 +90,8 @@ optional arguments:
   -v {0,1,2,3,4,5}, --verbose {0,1,2,3,4,5}
                         Enable verbose logging 0=critical, 1=error, 2=warning, 3=info, 4=debug, 5=trace.
   --log-file LOG_FILENAME
-                        Create output log file with chosen filename.```
+                        Create output log file with chosen filename.
+```
 
 macOS / Linux example:
   * `./flash-shelly.py -la` this will list all available shelly devices and report the current firmware version that is available.
