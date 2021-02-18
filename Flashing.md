@@ -52,8 +52,8 @@ Requirements: Python 3.6 or later, Firmware version 2.1 or later.
 
 You can do various things with the script see below:
 ```
-usage: flash-shelly.py [-h] [-m {homekit,keep,revert}] [-t {homekit,stock,all}] [-a] [-q] [-l] [-e [EXCLUDE ...]] [-n] [-y] [-V VERSION] [--variant VARIANT] [-c HAP_SETUP_CODE] [--ip-type {dhcp,static}]
-                       [--ip IPV4_IP] [--gw IPV4_GW] [--mask IPV4_MASK] [--dns IPV4_DNS] [-v {0,1,2,3,4,5}] [--log-file LOG_FILENAME]
+usage: flash-shelly.py [-h] [-m {homekit,keep,revert}] [-t {homekit,stock,all}] [-a] [-q] [-l] [-e [EXCLUDE ...]] [-n] [-y] [-V VERSION] [--variant VARIANT] [--local-file LOCAL_FILE] [-c HAP_SETUP_CODE]
+                       [--ip-type {dhcp,static}] [--ip IPV4_IP] [--gw IPV4_GW] [--mask IPV4_MASK] [--dns IPV4_DNS] [-v {0,1,2,3,4,5}] [--log-file LOG_FILENAME]
                        [hosts ...]
 
 Shelly HomeKit flashing script utility
@@ -77,10 +77,12 @@ optional arguments:
   -V VERSION, --version VERSION
                         Force a particular version.
   --variant VARIANT     Prerelease variant name.
+  --local-file LOCAL_FILE
+                        Use local file to flash.
   -c HAP_SETUP_CODE, --hap-setup-code HAP_SETUP_CODE
                         Configure HomeKit setup code, after flashing.
   --ip-type {dhcp,static}
-                        Configure static IP
+                        Configure network IP type (Static or DHCP)
   --ip IPV4_IP          set IP address
   --gw IPV4_GW          set Gateway IP address
   --mask IPV4_MASK      set Subnet mask address
@@ -88,14 +90,14 @@ optional arguments:
   -v {0,1,2,3,4,5}, --verbose {0,1,2,3,4,5}
                         Enable verbose logging 0=critical, 1=error, 2=warning, 3=info, 4=debug, 5=trace.
   --log-file LOG_FILENAME
-                        Create output log file with chosen filename.
-```
+                        Create output log file with chosen filename.```
 
 macOS / Linux example:
   * `./flash-shelly.py -la` this will list all available shelly devices and report the current firmware version that is available.
   * `./flash-shelly.py -am keep` this will update all available shelly devices on the current firmware type (Stock or HomeKit) to latest version.
   * `./flash-shelly.py hostname` this will update the device hostname to current firmware version that is available.
   * `./flash-shelly.py -m revert hostname` this will revert the device hostname to latest stock firmware version that is available (this can also be used with -a `./flash-shelly.py -am revert` to revert all devices on the network).
+  * `./flash-shelly.py --local-file=SHSW-1.zip hostname` to flash a local file to the device, you can use hostname or IP of the device.
 
 
 Windows example:
