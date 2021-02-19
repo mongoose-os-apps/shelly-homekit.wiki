@@ -1,0 +1,49 @@
+[[/resources/RGB-Settings.png]]
+
+***
+
+**Status:** Toggle button controls the relay ON or OOFF.
+
+**Power:** Shows the current / total used power usages.
+
+**Name:** Name of the accessory in HomeKit.
+
+**Color:** Preview colour currently set of the accessory, also shows hex value of colour.
+
+**Hue:**  Value in degrees of current hue.
+
+**Saturation:**  Value in percentage of current saturation.
+
+**Brightness:** Value in percentage of current brightness.  
+
+**Input Mode:** allows you to choose how the input associated with the switch will be controlling the relay (this is not present on devices like Plugs, that have no external input control).
+  * _Momentary:_ push button that is only engaged while it is being depressed. The relay state changes once per press.
+  * _Toggle:_ always relates the relay state to the power state ON or OFF coming from the switch. This works the same way for 1, 2 or 3 switches in a hallway. When you switch the Shelly via the home app or automations, it may not be in sync with the switch state any more and then you have to press the switch two times to switch the relay again.
+  * _Edge:_ means that the relay changes its state every time when the switch also changes. It doesn’t matter if the switch is on or off, it will also toggle the relay state. That’s a good mode if you want to use a wall switch and automations / home app without the effect mentioned above.
+  * _Detached:_ will not affect the output in any way and will instead the input will be disassociated from the relay, goto to "Input1" / "Input2" to configure it.
+  * _Activation:_ any input turns "ON" and resets Auto OFF timer.
+
+**Inverted Input:** This swaps the input method from Closed circuit to OPEN, and Open circuit to CLOSED..
+
+**Initial state:** How the relay acts upon power up or reboot.
+  * _Off:_ is in OFF position.
+  * _On:_ is in ON position
+  * _Last:_ returns to the same position before power was lost or rebooted.
+  * _Input:_ whatever the physical switch is set to.
+
+**Auto off:** Toggle to enable or disable auto off, when enabled this will automatically turn off the relay after a user set period of time.
+
+  When Input Mode is Momentary:
+  * _Short Press:_ Turns on the relay and activates the auto off.
+  * _Long Press:_ Turns on the relay, but bypasses the auto off, for this action only.
+
+**Auto off delay:** The delay time before the relay turns off, format is D:HH:MM:SS.sss (hidden when Auto off is disabled).
+  * _D:_ is the number of days
+  * _HH:_ is the numbers of hours
+  * _MM:_ is number of minutes.
+  * _SS:_ is the number of seconds
+  * _sss:_ is the number of milliseconds.
+
+**State LED:** Turns On / Off the LED Status indicator on the device (not available on Shelly1).
+
+**[Save]** button: Saves settings.
