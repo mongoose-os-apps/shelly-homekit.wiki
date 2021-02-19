@@ -2,7 +2,7 @@
 
 ***
 
-**Status:** Toggle button controls the relay ON or OOFF.
+**Status:** Toggle button controls the relay ON or OFF.
 
 **Power:** Shows the current / total used power usages.
 
