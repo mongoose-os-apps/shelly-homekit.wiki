@@ -7,8 +7,6 @@
 **Power:** Shows the current / total used power usages.
 
 **Name:** name of the switch relay in HomeKit.
-  * only used if your device has multiple switches, or you enable "Detached" mode.
-  * when adding a device with a single relay (Shelly1) the hostname is used as the switch name. (this could be changed in future versions)
 
 **HAP Type:** allows you to choose the type of accessory you would like to be shown in HomeKit.
   * _Disabled:_ Hides the switch from HomeKit.
