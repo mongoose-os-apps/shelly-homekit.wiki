@@ -16,7 +16,7 @@
 
 **Brightness:** Slider to adjust current value, Display of current brightness percentage.  
 
-**Input Mode:** allows you to choose how the input associated with the switch will be controlling the relay (this is not present on devices like Plugs, that have no external input control).
+**Input Mode:** Allows you to choose how the input associated with the switch will be controlling the relay (this is not present on devices like Plugs, that have no external input control).
   * _Momentary:_ push button that is only engaged while it is being depressed. The relay state changes once per press.
   * _Toggle:_ always relates the relay state to the power state ON or OFF coming from the switch. This works the same way for 1, 2 or 3 switches in a hallway. When you switch the Shelly via the home app or automations, it may not be in sync with the switch state any more and then you have to press the switch two times to switch the relay again.
   * _Edge:_ means that the relay changes its state every time when the switch also changes. It doesn’t matter if the switch is on or off, it will also toggle the relay state. That’s a good mode if you want to use a wall switch and automations / home app without the effect mentioned above.
@@ -34,8 +34,8 @@
 **Auto off:** Toggle to enable or disable auto off, when enabled this will automatically turn off the relay after a user set period of time.
 
   When Input Mode is Momentary:
-  * _Short Press:_ Turns on the relay and activates the auto off.
-  * _Long Press:_ Turns on the relay, but bypasses the auto off, for this action only.
+  * _Short Press:_ turns on the relay and activates the auto off.
+  * _Long Press:_ turns on the relay, but bypasses the auto off, for this action only.
 
 **Auto off delay:** The delay time before the relay turns off, format is D:HH:MM:SS.sss (hidden when Auto off is disabled).
   * _D:_ is the number of days
