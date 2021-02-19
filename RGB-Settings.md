@@ -8,13 +8,13 @@
 
 **Name:** Name of the accessory in HomeKit.
 
-**Color:** Preview colour currently set of the accessory, also shows hex value of colour.
+**Color:** Preview color currently set of the accessory, also shows hex value of color.
 
-**Hue:**  Value in degrees of current hue.
+**Hue:**  Slider to adjust current value, Display of current hue in degrees.
 
-**Saturation:**  Value in percentage of current saturation.
+**Saturation:**  Slider to adjust current value, Display of current saturation percentage.
 
-**Brightness:** Value in percentage of current brightness.  
+**Brightness:** Slider to adjust current value, Display of current brightness percentage.  
 
 **Input Mode:** allows you to choose how the input associated with the switch will be controlling the relay (this is not present on devices like Plugs, that have no external input control).
   * _Momentary:_ push button that is only engaged while it is being depressed. The relay state changes once per press.
