@@ -2,7 +2,7 @@ Code contributions are welcome! See open issues and feel free to pick one up.
 
 ## Requirements
 
- * Ubuntu or other Linux machine (TODO: test and describe a Windows setup).
+ * Ubuntu, other Linux machine, or macOS (TODO: test and describe a Windows setup).
  * GNU make.
  * cURL, gzip utilities
  * For local builds - Docker engine (Community Edition).
