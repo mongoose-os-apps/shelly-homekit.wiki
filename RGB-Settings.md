@@ -6,8 +6,6 @@
 
 **Power:** Shows the current / total used power usages.
 
-**Name:** Name of the accessory in HomeKit.
-
 **Color:** Preview color currently set of the accessory, also shows hex value of color.
 
 **Hue:**  Slider to adjust current value, Display of current hue in degrees.
@@ -15,6 +13,8 @@
 **Saturation:**  Slider to adjust current value, Display of current saturation percentage.
 
 **Brightness:** Slider to adjust current value, Display of current brightness percentage.  
+
+**Name:** Name of the accessory in HomeKit.
 
 **Input Mode:** Allows you to choose how the input associated with the switch will be controlling the relay (this is not present on devices like Plugs, that have no external input control).
   * _Momentary:_ push button that is only engaged while it is being depressed. The relay state changes once per press.
@@ -43,7 +43,5 @@
   * _MM:_ is number of minutes.
   * _SS:_ is the number of seconds
   * _sss:_ is the number of milliseconds.
-
-**State LED:** Turns On / Off the LED Status indicator on the device (not available on Shelly1).
 
 **[Save]** button: Saves settings.
