@@ -91,6 +91,7 @@ optional arguments:
                         Enable verbose logging 0=critical, 1=error, 2=warning, 3=info, 4=debug, 5=trace.
   --log-file LOG_FILENAME
                         Create output log file with chosen filename.
+  --reboot              Preform a reboot of the device.
 ```
 
 macOS / Linux example:
