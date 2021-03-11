@@ -19,8 +19,9 @@ If you want to read more about this, please look into issue [#215](https://githu
 The default for most routers and access points is to have the WiFi channel set to automatic. This might be not your best option.
 You should use some wifi scanner app to figure out which channel is more available around you to avoid unnecessary interference and consequentially drop in connectivity.
 
-Note 1: If you have more than one access point, you can set them both with the same SSID, but be sure to have different non overlapping channels configured there.
-Note 2: On 2.4 GHz networks, the best non overlapping channels are 1, 6 and 11 or if your in UK and hardware supports it 2, 8 and 13. As channel 11 is very close to Zigbee channels.
+Note 1: If you have more than one access point, you can set them both with the same SSID, but be sure to have different non overlapping channels configured there. 
+
+Note 2: On 2.4 GHz networks, the best non overlapping channels are 1, 6 and 11 (or if you are in the UK and hardware supports it: 2, 8 and 13) as channel 11 is very close to Zigbee channels.
 
 If you want to read more about this, please look into issue [#215](https://github.com/mongoose-os-apps/shelly-homekit/issues/215)
 
