@@ -16,11 +16,11 @@ Firmware is mased on Mongoose OS, please download and install the mos utility fr
 
    * Essentially the same, except Shelly2.5 also exposes RST pin
 
- * You will need a USB-to-serial converter, any dongle will do, as long as it has RX and TX pins and uses 3.3V TTL level. We will use one based on FT232 chip.
+ * You will need a USB-to-serial converter, any dongle will do, as long as it has RX and TX pins and uses 3.3V TTL level. We will use one based on FT232 chip. You can try this one : [B01N9RZK6I](https://www.amazon.fr/gp/product/B01N9RZK6I) or [B01I720HTG](https://www.amazon.fr/Solution-Connector-Supports-Android-3-3V-5V/dp/B01I720HTG)
 
  * Making the connections
    * Shelly1 uses a standard 2.5mm pitch connector and you can use standard jumper wires.
-   * Shelly2.5 uses smaller pitch connector, you will need to buy one or improvise.
+   * Shelly2.5 uses smaller pitch connector, you will need to buy one or improvise. You can try [B07TS2KPW7](https://www.amazon.fr/shelly-2-5-Adpter/dp/B07TS2KPW7) but it's not perfect
    * Either way, you need to connect:
      * RX    - TX
      * TX    - RX
