@@ -4,8 +4,6 @@
 
 **Status:** Toggle button controls the relay ON or OFF.
 
-**Power:** Shows the current / total used power usages.
-
 **Color:** Preview color currently set of the accessory, also shows hex value of color.
 
 **Hue:**  Slider to adjust current value, Display of current hue in degrees.
