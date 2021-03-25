@@ -38,7 +38,7 @@ After this, position of the curtain can be controlled from the Home app as well 
 
 When "Detached" mode is enabled you should see 2 new sections called "Input 1" and "Input 2". To use "Detached" mode we recommend using a Momentary type physical switch.
 
-[[/resources/RollerShutter-Input-section.jpg]]
+[[/resources/RollerShutter-Input-section.png]]
 
 **Name:** name of the accessory in HomeKit.
 
