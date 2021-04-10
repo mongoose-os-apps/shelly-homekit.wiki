@@ -13,4 +13,4 @@ your looking for something like
 * invoke http://xxx.xxx.xxx.xxx/rpc/Shelly.Abort in a new tab
 * close this tab, do not wait for the page to load something.
 * save http://xxx.xxx.xxx.xxx/debug/log from the tab
-* when device comes back, get the core dump by doing http://xxx.xxx.xxx.xxx/debug/coresave and send it to @rojer , along with the log and debug info tab contents.
+* when device comes back, get the core dump by doing http://xxx.xxx.xxx.xxx/debug/core save send it to @rojer , along with the log and debug info tab contents.
