@@ -27,7 +27,7 @@
   * [Tips & Tricks](Tips-&-Tricks)
 * [[Development]]
   * [API](Development#API)
-  * [Core Dump](Core-Dump)
+  * [[Core Dump]]
   * [[Internals]]
   * [[Serial connection]]
   * [Web UI development](Development#web-ui-development)
