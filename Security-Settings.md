@@ -1,6 +1,13 @@
-Set a device password.
+[[/resources/Security-Settings.png]]
 
-To remove password, leave "New Password" blank.
+***
+
+**New Password:** Set a device password, To remove password, leave "New Password" blank.
+
+**Save button:** Save the password.
+
+**Logout:** Logout of webpage.
+
 
 ## Password Recovery
 
