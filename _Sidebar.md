@@ -16,6 +16,7 @@
     * [Roller Shutter Settings](Roller-Shutter-Settings)
     * [HomeKit Settings](HomeKit-settings)
     * [WiFi Settings](WiFi-Settings)
+    * [Security Settings](Security-Settings)
     * [System Settings](System-Settings)
     * [Firmware Settings](Firmware)
 * HomeKit
