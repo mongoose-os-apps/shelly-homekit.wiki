@@ -18,6 +18,7 @@
 **Valve Type:** Allows you to choose the type of water accessory you would like to be shown in HomeKit (this is only available when HAP Type is set to 'Valve').
   * _Generic Valve:_ shown as a garden tap in HomeKit.
   * _Irrigation:_ shown as a Sprinkler Irrigation in HomeKit.
+
 _NOTE: Apple's Home app doesn't support the valve in automatisations and scenes, you can work around that by using other app like Home+ or Eve._
 
 **Input Mode:** Allows you to choose how the input associated with the switch will be controlling the relay (this is not present on devices like Plugs, that have no external input control).
