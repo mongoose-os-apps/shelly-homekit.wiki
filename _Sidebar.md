@@ -22,7 +22,8 @@
 * HomeKit
   * [Adding device](Adding-device)
   * [Stateless Toggle Example](Stateless-Toggle-Switch)
-  * [Trouble Shooting](Trouble-Shooting)
+  * [Trouble Shooting](Trouble-Shooting).
+    * [Understanding WiFi Signal Strength](Understanding-WiFi-Signal-Strength)
     * [No Response / Unable To Add Accessory](Trouble-Shooting#no-response-or-unable-to-add-accessory-in-homekit)
     * [Issues with Automations](Trouble-Shooting#issues-with-automations)
   * [Tips & Tricks](Tips-&-Tricks)
