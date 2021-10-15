@@ -172,7 +172,7 @@ $ curl http://shelly1-test.local/rpc/Shelly.SetSwitch -d '{"id": 123, "type": 0,
 {"code":400,"message":"component not found"}
 ```
 
-You will need to find the switch type you are try to control, those can be found [here]( https://github.com/mongoose-os-apps/shelly-homekit/src/shelly_component.hpp#L26).
+You will need to find the switch type you are try to control, those can be found [here](https://github.com/mongoose-os-apps/shelly-homekit/blob/master/src/shelly_component.hpp#L26).
 
 **You can call these in a weburl as follows:**
 
