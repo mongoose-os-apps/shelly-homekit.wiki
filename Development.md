@@ -191,4 +191,5 @@ When using this API in conjuction with the stock shelly firmware to send URL com
 * `http://192.168.3.49/rpc/Shelly.InjectInputEvent?id=1&event=2`
 
 The device status can be read this way.
+* `http://shelly1-test.local/rpc/Shelly.GetInfo`
 * `http://shelly1-test.local/rpc/Shelly.GetInfoExt`
