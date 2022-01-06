@@ -187,7 +187,7 @@ for a detached input.
 * `http://shelly1-test.local/rpc/Shelly.InjectInputEvent?id=1&event=2`
 
 and for roller door opening
-* 'http://shelly25-test.local/rpc/Shelly.SetState?type=4&id=1&state=%7b%22tgt_pos%22%3a50%7d'
+* `http://shelly25-test.local/rpc/Shelly.SetState?type=4&id=1&state=%7b%22tgt_pos%22%3a50%7d`
 
 
 When using this API in conjuction with the stock shelly firmware to send URL commands, you need to use the IP of the device:
