@@ -2,7 +2,7 @@
 
   * Watch a 2 minute [video](https://www.youtube.com/watch?v=BZc-kp4dDRw).
 
-  * Use the following URLs depending on the device model: 
+  * Use the following URLs depending on the device model (please replace A.B.C.D with your devices current IP address): 
 
     * Shelly 1: `http://A.B.C.D/ota?url=http://rojer.me/files/shelly/shelly-homekit-Shelly1.zip`
     * Shelly 1L: `http://A.B.C.D/ota?url=http://rojer.me/files/shelly/shelly-homekit-Shelly1L.zip`
