@@ -17,7 +17,7 @@ If a device does not appear on the list of new devices to be added, this could b
 ## From crash looping or otherwise misbehaving firmware
 
 If firmware won't stay up or is otherwise misbehaving in some way that requires full reset, it can be put into a fail-safe mode: 
-power off the device, power it on, then press and hold the device button while the LED is flashing rapidly (you have 3 seconds). Hold until LED is solid on (not currently available on Shelly 1 as it doesn't have a button or LED, file an issue if you have suggestions on what to do about it).
+power off the device, power it on, then press and hold the device button while the LED is flashing rapidly (you have 5 seconds). Hold until LED is solid on (not currently available on Shelly 1 as it doesn't have a button or LED, file an issue if you have suggestions on what to do about it).
 
 In this mode device wipes all its configuration, HAP and WiFi and reverts back to AP mode. Bare-bones web interface will be available at http://192.168.33.1/ when connected to the device's AP, it allows uploading new firmware (can be HomeKit or stock).
 
