@@ -6,24 +6,34 @@ Firmware is compatible with stock and can be uploaded via OTA (Watch a 2 minute 
 
 Summary of supported devices and features
 
-||[1]|[1PM]|[1L]|[Plug]|[PlugS]|2|[2.5]|[i3]|[RGBW2]|
-|-|-|-|-|----|-----|-|---|--|-----|
-|Switch & Co.|✓|✓|✓|✓|✓|✓|✓|✗|✗|
-|Stateless Input|✓|✓|✓|✗|✗|✓|✓|✓|✓|
-|Sensors|✓|✓|✓|✗|✗|✓|✓|✓|✓|
-|Garage door opener|✓|✓|✗|✗|✗|✓|✓|✗|✗|
-|Roller shutter mode|✗|✗|✗|✗|✗|✗|✓|✗|✗|
-|Power measurement|✗|✓|-|✓|✓|✗|✓|✗|-|
-|RGB(W)|✗|✗|✗|✗|✗|✗|✗|✗|✓|
+## Supported devices and features
 
-_✓ supported, - possible but not supported yet, ✗ not possible_  
-_Switch & Co. includes lock, outlet, valve_
+||[1]|[1PM]|[+1]|[+1PM]|[1L]|[Plug]|[PlugS]|2|[2.5]|[i3]|[+i4]|[UNI]|[RGBW2]|[Bulb]|[Duo]|[Vintage]|
+|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|
+|Switch & Co.<sup>1</sup>|✓|✓|✓|✓|✓|✓|✓|✓|✓|✗|✗|✓|✗|✗|✗|✗|
+|Stateless Input<sup>2</sup>|✓|✓|✓|✓|✓|✗|✗|✓|✓|✓|✓|✓|✓|✗|✗|✗|
+|Sensors<sup>3</sup>|✓|✓|✓|✓|✓|✗|✗|✓|✓|✓|✓|✓|✓|✗|✗|✗|
+|Temperature measurement|✓<sup>4</sup>|✓<sup>4</sup>|✗|✗|✗|✗|✗|✗|✗|✗|✗|-|✗|✗|✗|✗|
+|Garage door opener|✓|✓|✓|✓|✗|✗|✗|✓|✓|✗|✗|✓|✗|✗|✗|✗|
+|Roller shutter mode|✗|✗|✗|✗|✗|✗|✗|✗|✓|✗|✗|✗|✗|✗|✗|✗|
+|Power measurement|✗|✓|✗|✓|-|✓|✓|✗|✓|✗|✗|✗|-|-|-|-|
+|RGB(W)|✗|✗|✗|✗|✗|✗|✗|✗|✗|✗|✗|✗|✓|✓|✗|✗|
+|CCT|✗|✗|✗|✗|✗|✗|✗|✗|✗|✗|✗|-|✓|✗|✓|✗|
+|Brightness control|✗|✗|✗|✗|✗|✗|✗|✗|✗|✗|✗|-|✓|✓|✓|✓|
+
+_Notes:_  
+_✓: supported_  
+_-: possible but not supported yet_  
+_✗: not possible_  
+_1: includes lock, outlet and valve_  
+_2: includes doorbell_  
+_3: includes motion, occupancy, contact, smoke, leak_  
+_4: with [Sensor AddOn](https://shop.shelly.cloud/temperature-sensor-addon-for-shelly-1-1pm-wifi-smart-home-automation#312)_ and DS18B20 sensor  
 
 Features that are not yet supported:
  * Cloud connections: no Shelly Cloud, no MQTT
  * Remote actions (web hooks)
  * Valve with timer support
- * Temprature addon
 
 Reverting to stock firmware is also supported [see here](Flashing#reverting-to-stock-firmware).
 
