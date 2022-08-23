@@ -2,18 +2,10 @@
 
   * Watch a 2 minute [video](https://www.youtube.com/watch?v=BZc-kp4dDRw).
 
-  * Use the following URLs depending on the device model (please replace A.B.C.D with your devices current IP address): 
+  * Use the following URL (please replace A.B.C.D with your devices current IP address):
+    * `http://A.B.C.D/ota?url=http://rojer.me/shelly/update`
 
-    * Shelly 1: `http://A.B.C.D/ota?url=http://rojer.me/files/shelly/shelly-homekit-Shelly1.zip`
-    * Shelly 1L: `http://A.B.C.D/ota?url=http://rojer.me/files/shelly/shelly-homekit-Shelly1L.zip`
-    * Shelly 1PM: `http://A.B.C.D/ota?url=http://rojer.me/files/shelly/shelly-homekit-Shelly1PM.zip`
-    * Shelly 2: `http://A.B.C.D/ota?url=http://rojer.me/files/shelly/shelly-homekit-Shelly2.zip`
-    * Shelly 2.5: `http://A.B.C.D/ota?url=http://rojer.me/files/shelly/shelly-homekit-Shelly25.zip`
-    * Shelly I3: `http://A.B.C.D/ota?url=http://rojer.me/files/shelly/shelly-homekit-ShellyI3.zip`
-    * Shelly Plug: `http://A.B.C.D/ota?url=http://rojer.me/files/shelly/shelly-homekit-ShellyPlug.zip`
-    * Shelly Plug S: `http://A.B.C.D/ota?url=http://rojer.me/files/shelly/shelly-homekit-ShellyPlugS.zip`
-
- * If everything goes well, after 30 seconds or so you will see LED blinking (see LED indication section [here](LED-indication))
+ * If everything goes well, after at most a minute or so you will see LED blinking (see LED indication section [here](LED-indication))
    and a different web interface at the same device address.
 
   * Script for an automated way to update your devices (see below).
