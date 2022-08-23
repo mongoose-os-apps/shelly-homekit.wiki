@@ -9,8 +9,8 @@
    and a different web interface at the same device address.
 
   * Script for an automated way to update your devices (see below).
-    * ./flash-shelly.py hostname  (for single device)
-    * ./flash-shelly.py -a  (for all devices on the network)
+    * `./flash-shelly.py hostname  (for single device)`
+    * `./flash-shelly.py -a  (for all devices on the network)`
 
 ***
 
