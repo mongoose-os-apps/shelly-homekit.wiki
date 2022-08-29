@@ -2,11 +2,11 @@
 
   * Watch a 2 minute [video](https://www.youtube.com/watch?v=BZc-kp4dDRw).
 
-  * Use the following URL (please replace A.B.C.D with your devices current IP address):
-    * `http://A.B.C.D/ota?url=http://rojer.me/shelly/update`
+  * Use the following URL (replace `A.B.C.D` with your devices current IP address):
+    * `http://A.B.C.D/ota?url=http://shelly.rojer.cloud/update`
 
- * If everything goes well, after at most a minute or so you will see LED blinking (see LED indication section [here](LED-indication))
-   and a different web interface at the same device address.
+  * If everything goes well, after at most a minute or so you will see LED blinking (see LED indication section [here](LED-indication))
+    and a different web interface at the same device address.
 
   * Script for an automated way to update your devices (see below).
     * `./flash-shelly.py hostname  (for single device)`
