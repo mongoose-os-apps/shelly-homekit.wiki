@@ -174,6 +174,12 @@ $ curl http://shelly1-test.local/rpc/Shelly.SetSwitch -d '{"id": 123, "type": 0,
 
 You will need to find the switch type you are try to control, those can be found [here](https://github.com/mongoose-os-apps/shelly-homekit/blob/master/src/shelly_component.hpp#L26).
 
+If you are using a password to secure the web access, you have to add the following arguments to your curl API call:
+```
+--user "admin:<password>" --digest
+```
+The Username is always "admin".
+
 **You can call these in a weburl as follows:**
 
 For GET requests, construct args from query string, for example, this will turn on the switch relay.
