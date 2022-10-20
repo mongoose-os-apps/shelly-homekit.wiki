@@ -177,10 +177,10 @@ You will need to find the switch type you are try to control, those can be found
 **You can call these in a weburl as follows:**
 
 For GET requests, construct args from query string, for example, this will turn on the switch relay.
-* `http://shelly1-test.local/rpc/Shelly.SetState?id=1&type=0&state=%7b%22state%22%3atrue%7d`
+* `http://shelly1-test.local/rpc/Shelly.SetState?id=1&type=0&state={"state":true}`
 
 example for Garage Door Opener:
-* `http://shelly1-test.local/rpc/Shelly.SetState?id=1&type=5&state=%7b%22toggle%22%3atrue%7d`
+* `http://shelly1-test.local/rpc/Shelly.SetState?id=1&type=5&state={"toggle":true}`
 
 for a detached input.
 * Single press: `event=1`, Double press: `event=2`, Long press: `event=3`
