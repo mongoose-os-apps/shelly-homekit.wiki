@@ -30,6 +30,9 @@ Fetching libota-common-esp8266.a (latest) from https://github.com/mongoose-os-li
 Fetching libota-http-client-esp8266.a (latest) from https://github.com/mongoose-os-libs/ota-http-client/releases/download/latest/libota-http-client-esp8266.a...
 Fetching libota-http-server-esp8266.a (latest) from https://github.com/mongoose-os-libs/ota-http-server/releases/download/latest/libota-http-server-esp8266.a...
 Firmware saved to /home/username/shelly-homekit/build_Shelly1/fw.zip
+
+cp ./build_Shelly1/fw.zip shelly-homekit-Shelly1.zip
+
 ```
 
 #### Shelly25
