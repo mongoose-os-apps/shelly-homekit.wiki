@@ -13,7 +13,19 @@ Code contributions are welcome! See open issues and feel free to pick one up.
 ## Building
 
 In the top level directory, run `make` with the desired target - one of `Shelly1`, `Shelly1PM`, `Shelly2`, `Shelly25` or `ShellyPlugS`.
+#### Shelly1
+```
+$ make Shelly1
+mos build --platform=esp8266 --build-var=MODEL=Shelly1 \
+  --build-dir=./build_Shelly1 --binary-libs-dir=./binlibs  --local
+Fetching libmongoose-esp8266-nossl.a (latest) from https://github.com/mongoose-os-libs/mongoose/releases/download/latest/libmongoose-esp8266-nossl.a...
+Fetching libota-common-esp8266.a (latest) from https://github.com/mongoose-os-libs/ota-common/releases/download/latest/libota-common-esp8266.a...
+Fetching libota-http-client-esp8266.a (latest) from https://github.com/mongoose-os-libs/ota-http-client/releases/download/latest/libota-http-client-esp8266.a...
+Fetching libota-http-server-esp8266.a (latest) from https://github.com/mongoose-os-libs/ota-http-server/releases/download/latest/libota-http-server-esp8266.a...
+Firmware saved to /home/username/shelly-homekit/build_Shelly1/fw.zip
+```
 
+#### Shelly25
 ```
  $ make Shelly25 MOS=/home/rojer/cesanta/mos/mos
 gzip -9 -c fs_src/index.html > fs/index.html.gz
