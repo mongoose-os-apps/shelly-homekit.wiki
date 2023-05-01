@@ -8,6 +8,13 @@ Code contributions are welcome! See open issues and feel free to pick one up.
  * For local builds - Docker engine (Community Edition).
  * `mos` CLI tool - get it [here](https://mongoose-os.com/docs/mongoose-os/quickstart/setup.md).
 
+#### mos
+Install Generic MacOS/Linux mos CLI tool
+```
+curl -fsSL https://mongoose-os.com/downloads/mos/install.sh | /bin/bash
+mos
+```
+
 ***
 
 ## Building
