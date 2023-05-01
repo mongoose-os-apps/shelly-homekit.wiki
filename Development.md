@@ -27,7 +27,7 @@ Firmware saved to /home/username/shelly-homekit/build_Shelly1/fw.zip
 
 #### Shelly25
 ```
- $ make Shelly25 MOS=/home/rojer/cesanta/mos/mos
+$ make Shelly25 MOS=/home/rojer/cesanta/mos/mos
 gzip -9 -c fs_src/index.html > fs/index.html.gz
 gzip -9 -c fs_src/style.css > fs/style.css.gz
 /home/rojer/cesanta/mos/mos build --platform=esp8266 --build-var=MODEL=Shelly25  --build-dir=./build_Shelly25 --binary-libs-dir=./binlibs
