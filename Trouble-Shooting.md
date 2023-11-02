@@ -31,6 +31,13 @@ You can/should change your network definitions to make sure your are using stati
 
 If you want to read more about this, please look into issue [#108](https://github.com/mongoose-os-apps/shelly-homekit/issues/108)
 
+### You have Ubiquiti networking equipment and UAPSD is not ticked
+UAPSD stands for Unscheduled Automatic Power Save Delivery, also known as WMM power save. This is off by default for Ubiquiti networks. To enable UAPSD for your wireless network follow these steps:
+1. Go to UniFi control panel
+2. Click settings
+3. Click wifi network your device is on
+4. Scroll down and tick UAPSD 
+5. Click Apply 
 
 # Issues with Automations.
 
