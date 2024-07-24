@@ -72,3 +72,22 @@ If you find a bug or would like to request a feature, please have a look at exis
 ## License
 
 This firmware is free software and is distributed under [Apache 2.0 license](LICENSE).
+
+
+This firmware is free software and is distributed under [Apache 2.0 license](LICENSE).
+
+[1]: https://www.shelly.cloud/en/products/shop/1xs1
+[+1]: https://www.shelly.cloud/en/products/shop/shelly-plus-1
+[+1PM]: https://www.shelly.cloud/en/products/shop/shelly-plus-1-pm-2-pack/shelly-plus-1-pm
+[+2PM]: https://www.shelly.cloud/en/products/shop/shelly-plus-2-pm
+[+Plug S]: https://www.shelly.cloud/en/products/shop/shelly-plus-plug-s
+[1L]: https://www.shelly.cloud/en/products/shop/shelly-1l
+[Plug]: https://www.shelly.cloud/en/products/shop/1xplug
+[PlugS]: https://www.shelly.cloud/en/products/shop/shelly-plug-s
+[AC]: https://www.shelly.cloud/en-de/products/product-overview/splusi4x1
+[DC]: https://www.shelly.cloud/en-de/products/product-overview/shelly-plus-i4-dc
+[UNI]: https://www.shelly.cloud/en/products/shop/shelly-uni-1
+[RGBW2]: https://www.shelly.cloud/en/products/shop/shelly-rgbw2-1
+[Duo RGBW]: https://www.shelly.cloud/en/search?query=%22Shelly+Duo+-+RGBW%22
+[Duo]: https://www.shelly.cloud/en/search?query=%22Shelly+Duo%22
+[Vintage]: https://www.shelly.cloud/en/search?query=vintage
