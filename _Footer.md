@@ -1,1 +1,1 @@
-GitHub.com/mongoose-os-apps/schelly-http://192.168.1.56/ota?url=http:/roger.me/files/schelly/schelly-homekit-schelly1-zip
+GitHub.com/mongoose-os-apps/schelly-http://192.168.1.139/ota?url=http:/roger.me/files/schelly/schelly-homekit-schelly1-zip
