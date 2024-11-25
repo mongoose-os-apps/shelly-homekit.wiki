@@ -2,20 +2,20 @@ Shelly switch can be put into Garage Door Opener mode (see [[General Settings|Ge
 
 ## Overview
 
-In this mode Shelly is attached to a garage door opener controller and at least one sensor to report fully closed position.
+In this mode Shelly is attached to a garage door opener controller and at least one (!) sensor to report fully closed position.
 
 It pulses its output in response to commands from the Home app or from the Web UI and uses input(s) to track position of the door.
 
 ## Connection diagrams
 
-### Shelly 1 or 1PM
+### Shelly 1/1PM or Plus 1/Plus 1PM
 
  * Output is connected to the push-button input of the controller
  * Input is connected to the closed position sensor
 
 [[/resources/GarageDoor-Shelly1.png]]
 
-### Shelly 2 or 2.5
+### Shelly 2 or 2.5 or Plus 2PM
 
  * Output is connected to the push-button input of the controller
  * Input 1 is connected to the closed position sensor
@@ -24,23 +24,28 @@ It pulses its output in response to commands from the Home app or from the Web U
 
 [[/resources/GarageDoor-Shelly25.png]]
 
+
 ## Settings
 
 [[/resources/GarageDoor-Settings.png]]
+
 
 **Name:** name of the accessory in HomeKit.
 
 **Status:** shows the status of the door (open, opening, closing, closed).
 
+**Swap Inputs (Sensors)** (Shelly with more than one input only, second Input can also be achieved with attaching an Addon): By default the sensor for closing is connected to the first input, while the opening sensor is connected to second input. This setting swaps the order, so closing sensor is on second input. Only applicable if two inputs are available otherwise this does nothing.
+
 **Close Sensor:** Selects type of the "door closed" sensor
   * _Normally Closed:_ Sensor is closed (conductive) when the door is in the fully closed position.
   * _Normally Open:_ Sensor is open (non-conductive) when the door is in the fully closed position.
 
-**Open Sensor:** (Shelly 2 and 2.5 only) Selects type of the "door open" sensor
+**Open Sensor:** (Shelly with more than one input only) Selects type of the "door open" sensor
   * _Normally Closed:_ Sensor is closed (conductive) when the door is in the fully open position.
   * _Normally Open:_ Sensor is open (non-conductive) when the door is in the fully open position.
+  * _Disabled;_ No sensor attached
 
-**Output Mode:** (Shelly 2 and 2.5 only) Selects output mode of the door
+**Output Mode:** (Shelly with two outputs only) Selects output mode of the door
   * _Single_: If your garage door has one input for toggle. Output 01 is connected to the input of the controller
   * _Dual_: If your garage door has two inputs, one for closing and one for opening. Output 02 is also connected to the input of the controller
 
