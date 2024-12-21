@@ -19,16 +19,7 @@
  It is possible to revert back to stock firmware.
 
  * You can revert to stock firmware via the device webUI by clicking the "Revert" button, see [here](System-Settings) 
- * Stock firmware for can be downloaded from the official URL's below, and upload via web interface.:
-   * [Shelly 1](https://api.shelly.cloud/firmware/SHSW-1.zip)
-   * [Shelly 1L](https://api.shelly.cloud/firmware/SHSW-L.zip)
-   * [Shelly 1PM](https://api.shelly.cloud/firmware/SHSW-PM.zip)
-   * [Shelly 2](https://api.shelly.cloud/firmware/SHSW-21.zip)
-   * [Shelly 2.5](https://api.shelly.cloud/firmware/SHSW-25.zip)
-   * [Shelly I3](https://api.shelly.cloud/firmware/SHIX3-1.zip)
-   * [Shelly Plug](https://api.shelly.cloud/firmware/SHPLG.zip)
-   * [Shelly Plug S](https://api.shelly.cloud/firmware/SHPLG-S.zip)
-
+ * Stock firmware for all supported devices can be downloaded [here](https://rojer.me/files/shelly/stock/latest/)
  * Script for an automated way to revert your devices to stock firmware (see below).
     * ./flash-shelly.py -m revert hostname
 
