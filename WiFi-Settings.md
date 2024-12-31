@@ -10,7 +10,7 @@
 
 **Power saving:** 
 
-0 - No power saving  
+Disabled - No power saving  
 2 - Modem Sleep Mode: your modem (Wi-Fi) will periodically go to sleep i.e. power save mode in between. This saves some energy.  
 1 - Light sleep mode: additionally to the modem the processor will periodically also sleep. This saves even more energy.
 
