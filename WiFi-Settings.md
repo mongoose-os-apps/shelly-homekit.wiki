@@ -4,9 +4,20 @@
 
 **Enable:** Toggle to enable / disable WiFi connection.
 
-**WiFi network:** SSID of your WiFi network.
+**Network:** The SSID of the WiFi network.
 
-**WiFi password:** Password of your WiFi network.
+**Password:** The Password of the WiFi network.
+
+**Nameserver:** The nameserver of the WiFi network.
+
+**Static IP:** Toggle to enable / disable use of a static IP address.
+
+**IP:** (only for Static IP) The static IP address to assign.
+
+**Netmask:** (only for Static IP) The netmask for use with static IP.
+
+**Gateway:** (only for Static IP) The gateway for use with static IP.
+
 
 **Power saving:** 
 
@@ -14,17 +25,22 @@ Disabled - No power saving
 2 - Modem Sleep Mode: your modem (Wi-Fi) will periodically go to sleep i.e. power save mode in between. This saves some energy.  
 1 - Light sleep mode: additionally to the modem the processor will periodically also sleep. This saves even more energy.
 
+**Status:** Shows the current connection status.
+
+**Network:** Shows the network name (SSID) of the current connection.
+
+**IP:** Shows the local IP address of the current connection.
+
 **RSSI:** Shows the strength of the current connection.
 
-  _RSSI meaning:_
+  _RSSI levels:_
 * -30 -> -66 Very Good
 * -67 -> -70 Good
-* -71 -> -79 Okay
+* -71 -> -79 OK
 * -80 -> -90 Bad
 
-**Host:** Shows the hostname of the device.
+**MAC:** Shows the MAC address of the device.
 
-**IP:** Shows the local IP of the current connection.
 
 
 **[Save]** button: saves settings.
