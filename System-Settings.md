@@ -4,7 +4,9 @@
 
 **Model:** shows the model name of the devices.
 
-**Device Id:** shows the Shelly device model and id.
+**Device ID:** shows the Shelly device model and id.
+
+**Host:** shows the Shelly device hostname.
 
 **Uptime:** show how long the device has been powered on.
 
