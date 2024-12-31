@@ -73,9 +73,6 @@ If you find a bug or would like to request a feature, please have a look at exis
 
 This firmware is free software and is distributed under [Apache 2.0 license](LICENSE).
 
-
-This firmware is free software and is distributed under [Apache 2.0 license](LICENSE).
-
 [1]: https://www.shelly.cloud/en/products/shop/1xs1
 [+1]: https://www.shelly.cloud/en/products/shop/shelly-plus-1
 [+1PM]: https://www.shelly.cloud/en/products/shop/shelly-plus-1-pm-2-pack/shelly-plus-1-pm
