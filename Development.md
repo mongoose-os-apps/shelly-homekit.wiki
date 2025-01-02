@@ -110,7 +110,7 @@ TODO: integrate [file-logger library](https://github.com/mongoose-os-libs/file-l
 
 While it is possible to use flashing over serial port as described [here](flashing.md), it's less than convenient in practice.
 
-Delayed commit =TA allows for fail-safe development with deployment over OTA. Here's how it works.
+Delayed commit OTA allows for fail-safe development with deployment over OTA. Here's how it works.
 
 ```
 $ make Shelly25 LOCAL=1 && curl -F commit_timeout=120 -F file=@build_Shelly25/fw.zip http://shellyswitch25-B955B6.local/update
