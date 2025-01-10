@@ -23,12 +23,12 @@
 
 Disabled - No power saving  
 
-**On Plus and newer devices / ESP32 and ESP32C3: **
+**On Plus and newer devices / ESP32 and ESP32C3:**
 
 2 - Max Saving  
 1 - Min saving
 
-**On Gen1 Devices / ESP8266 **
+**On Gen1 Devices / ESP8266**
 
 2 - Modem Sleep Mode: your modem (Wi-Fi) will periodically go to sleep i.e. power save mode in between. This saves some energy.  
 1 - Light sleep mode: additionally to the modem the processor will periodically also sleep. This saves even more energy.
