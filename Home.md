@@ -10,7 +10,9 @@ Summary of supported devices and features
 
 ### Gen 3 Devices
 
-Currently not supported.
+Shelly1Gen3 are supported but can only be flashed with the HomeKit firmware if they have the stock firmware version 1.7.5.  This firmware is available to download here:  
+
+https://rojer.me/files/shelly/stock/1.7.5/S1G3.zip.
 
 ### Plus devices
 
