@@ -10,9 +10,13 @@ Summary of supported devices and features
 
 ### Gen 3 Devices
 
-Shelly1Gen3 are supported but can only be flashed with the HomeKit firmware if they have the stock firmware version 1.7.5.  This firmware is available to download here:  
+Shelly1Gen3 devices are supported but can only be flashed with the HomeKit firmware if they have the stock firmware version 1.7.5.  
+
+This firmware is available to download here:  
 
 https://rojer.me/files/shelly/stock/1.7.5/S1G3.zip.
+
+I've found that the best way to add a new Shelly1Gen3 to my HomeKit is to use the Shelly App and add it to my Shelly account via Bluetooth.  You can then use the Shelly App to get it to connect to your preferred WiFi network.  Once an new device is on my WiFi, I also use the Shelly App to update (or revert) it to firmware version 1.7.5 by uploading the file above in the firmware setting page of the device's preferences menu.
 
 ### Plus devices
 
